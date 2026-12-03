@@ -1,44 +1,18 @@
-<!-- BEGIN provider card -->
-
-<figure class="provider-card">
-	<figcaption>
-		<div class="provider-card-feature">
-			<img src="{{ `/images/providers/`| relURL}}{{ . | urlize }}.png" alt="{{ . | title }}"> 
-			
-			<!-- <span>
-				{{ . }}
-			</span> -->
-			
-		</div>
-		<div class="provider-card-tags">
-			
-			<small class="tag">
-				{{ i18n "bonuses" }}: 
-				<b> 
-					CCC
-				</b>
-			</small>
-			<small class="tag">
-				{{ i18n "casinos" }}: <b> AAA </b>
-			</small>
-			
-		</div>
-		<div class="provider-card-content">
-			
-			
-			<!--<h2>
-				{{ . }}
-
-			</h2>-->
-
-			
-
-			<small> {{ i18n "txt18" }}: </small><b> BBB </b>
-			
-			
-		</div>
-		
-	</figcaption>
-</figure>
-
-<!-- END provider card -->
+{{ $slug := .name | urlize }}
+{{ $stats := index .site.Data.provider_demo_stats $slug }}
+<article class="provider-card">
+  {{ with .term }}
+    <a class="provider-card-feature" href="{{ .RelPermalink }}">
+      {{ partial "_provider-image.html" $ }}
+    </a>
+  {{ else }}
+    <div class="provider-card-feature">
+      {{ partial "_provider-image.html" . }}
+    </div>
+  {{ end }}
+  {{ with $stats }}
+    <div class="provider-card-metrics">
+      {{ partial "_provider-metrics.html" . }}
+    </div>
+  {{ end }}
+</article>

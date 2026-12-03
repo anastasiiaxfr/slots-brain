@@ -1,7 +1,7 @@
 ---
 title: "BIG BAD WOLF"
 # meta description
-description : " "
+description: "A sample game profile in the demo catalog."
 
 
 date: 2019-11-14T13:39:07+06:00
@@ -21,7 +21,7 @@ multiplayer: "No"
 site: "https://www.slotman.com/en/games/spinomenal/Slotman/51584"
 
 # page title background image
-bg_image: "images/backgrounds/header-bg.jpg"
+bg_image: "images/backgrounds/header-bg.png"
 feature: "images/games/BigBadWolf.webp"
   
 ---

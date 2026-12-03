@@ -1,469 +1,424 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Slotman Brain</title>
-    <link>https://examplesite.com/</link>
-    <description>Recent content on Slotman Brain</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/</link>
+    <description>Recent content on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
-    
-	<atom:link href="https://examplesite.com/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>3rd Deposit Bonus</title>
-      <link>https://examplesite.com/bonus/sm100/</link>
+      <link>//localhost:1313/bonus/sm100/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/sm100/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/sm100/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/casinos/betsson/</link>
+      <title>Aurora Lounge</title>
+      <link>//localhost:1313/casinos/casino_1/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/betsson/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino_1/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Aurora Lounge lounge.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/casinos/partycasino/</link>
+      <title>Blue Nebula</title>
+      <link>//localhost:1313/casinos/casino_9/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/partycasino/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino_9/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Blue Nebula lounge.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>BOOK OF REBIRTH</title>
-      <link>https://examplesite.com/casinos/bitstarz/</link>
+      <title>Comet Club</title>
+      <link>//localhost:1313/casinos/casino_4/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/bitstarz/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino_4/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Comet Club lounge.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>CONTACT</title>
-      <link>https://examplesite.com/casinos/casumo/</link>
+      <title>Copper Orbit</title>
+      <link>//localhost:1313/casinos/casino_8/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/casumo/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino_8/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Copper Orbit lounge.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>DIVINE FORTUNE</title>
-      <link>https://examplesite.com/casinos/druckgluck/</link>
+      <title>Coral Vault</title>
+      <link>//localhost:1313/casinos/casino_5/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/druckgluck/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino_5/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Coral Vault lounge.&lt;/p&gt;</description>
     </item>
-    
-    <item>
-      <title>DWARF MINE</title>
-      <link>https://examplesite.com/casinos/fairgo/</link>
-      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/fairgo/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
-    </item>
-    
     <item>
       <title>Free Spins</title>
-      <link>https://examplesite.com/bonus/sm50/</link>
+      <link>//localhost:1313/bonus/sm50/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/sm50/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/sm50/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>GREAT RHINO MEGAWAYS</title>
-      <link>https://examplesite.com/casinos/lvbet/</link>
+      <title>Lunar Junction</title>
+      <link>//localhost:1313/casinos/casino_11/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/lvbet/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino_11/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Lunar Junction lounge.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>HOLMES AND THE STOLEN STONES</title>
-      <link>https://examplesite.com/casinos/nordicbet/</link>
+      <title>Moonlit Arcade</title>
+      <link>//localhost:1313/casinos/casino/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/nordicbet/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Moonlit Arcade lounge.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>Jackpot Raiders</title>
-      <link>https://examplesite.com/casinos/unibet/</link>
+      <title>Neon Rally opens for practice</title>
+      <link>//localhost:1313/news/post2/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/unibet/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/news/post2/</guid>
+      <description>&lt;p&gt;The fictional Neon Rally introduces a practice scoreboard and daily challenges.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
     </item>
-    
-    <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/news/post2/</link>
-      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/news/post2/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
-    </item>
-    
     <item>
       <title>No Deposit Bonus</title>
-      <link>https://examplesite.com/bonus/sm75/</link>
+      <link>//localhost:1313/bonus/sm75/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/sm75/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/sm75/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
+    <item>
+      <title>Nova Terrace</title>
+      <link>//localhost:1313/casinos/casino_6/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_6/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Nova Terrace lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pixel Harbor</title>
+      <link>//localhost:1313/casinos/casino_2/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_2/</guid>
+      <description>&lt;p&gt;logo.png&amp;quot;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;ldquo;images/casinos/logo-w.png&amp;rdquo;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;A samp&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Promo 1</title>
-      <link>https://examplesite.com/bonus/promo1/</link>
+      <link>//localhost:1313/bonus/promo1/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo1/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo1/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Promo 3</title>
-      <link>https://examplesite.com/bonus/promo3/</link>
+      <link>//localhost:1313/bonus/promo3/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo3/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo3/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Promo 3</title>
-      <link>https://examplesite.com/bonus/promo8/</link>
+      <link>//localhost:1313/bonus/promo8/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo8/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo8/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Promo 4</title>
-      <link>https://examplesite.com/bonus/promo4/</link>
+      <link>//localhost:1313/bonus/promo4/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo4/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo4/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Promo 5</title>
-      <link>https://examplesite.com/bonus/promo5/</link>
+      <link>//localhost:1313/bonus/promo5/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo5/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo5/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Promo 6</title>
-      <link>https://examplesite.com/bonus/promo6/</link>
+      <link>//localhost:1313/bonus/promo6/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo6/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo6/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Promo 7</title>
-      <link>https://examplesite.com/bonus/promo7/</link>
+      <link>//localhost:1313/bonus/promo7/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo7/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo7/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
+    <item>
+      <title>Quartz Room</title>
+      <link>//localhost:1313/casinos/casino_7/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_7/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Quartz Room lounge.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Reload Bonus</title>
-      <link>https://examplesite.com/bonus/promo2/</link>
+      <link>//localhost:1313/bonus/promo2/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/bonus/promo2/</guid>
-      <description>Bonus Policy apply.
-  Welcome Bonus will run from 11/03/2020 until further notice.
-  Promo code: SM75.</description>
+      <guid>//localhost:1313/bonus/promo2/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>THE DOG HOUSE</title>
-      <link>https://examplesite.com/casinos/thedoghouse/</link>
+      <title>Starling Hall</title>
+      <link>//localhost:1313/casinos/casino_13/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/casinos/thedoghouse/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/casinos/casino_13/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Starling Hall lounge.&lt;/p&gt;</description>
     </item>
-    
+    <item>
+      <title>Velvet Circuit</title>
+      <link>//localhost:1313/casinos/casino_12/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_12/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Velvet Circuit lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Violet Pier</title>
+      <link>//localhost:1313/casinos/casino_10/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_10/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Violet Pier lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A preview of bonus cards</title>
+      <link>//localhost:1313/news/post5/</link>
+      <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/news/post5/</guid>
+      <description>&lt;p&gt;See how the catalog displays sample limits, promo codes and free spins.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>JOHN HUNTER AND THE BOOK OF TUT</title>
-      <link>https://examplesite.com/game/other/johnhunterandthebookoftut/</link>
+      <link>//localhost:1313/games/other/johnhunterandthebookoftut/</link>
       <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/johnhunterandthebookoftut/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/johnhunterandthebookoftut/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
-    <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/news/post5/</link>
-      <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/news/post5/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
-    </item>
-    
     <item>
       <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/game/other/jackpot/</link>
+      <link>//localhost:1313/games/other/jackpot/</link>
       <pubDate>Sat, 23 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/jackpot/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/jackpot/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/news/post3/</link>
+      <title>Three ways to filter the library</title>
+      <link>//localhost:1313/news/post3/</link>
       <pubDate>Sat, 23 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/news/post3/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/news/post3/</guid>
+      <description>&lt;p&gt;Compare the sample game catalog by category, studio or featured collection.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
     </item>
-    
+    <item>
+      <title>Inside the Aurora Lounge</title>
+      <link>//localhost:1313/news/post4/</link>
+      <pubDate>Fri, 22 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/news/post4/</guid>
+      <description>&lt;p&gt;Take a look at a fictional lounge profile with example payment options and review notes.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Jackpot Raiders</title>
-      <link>https://examplesite.com/game/other/jackpotraiders/</link>
+      <link>//localhost:1313/games/other/jackpotraiders/</link>
       <pubDate>Fri, 22 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/jackpotraiders/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/jackpotraiders/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/news/post4/</link>
-      <pubDate>Fri, 22 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/news/post4/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <title>A tour of the demo catalog</title>
+      <link>//localhost:1313/news/post1/</link>
+      <pubDate>Thu, 21 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/news/post1/</guid>
+      <description>&lt;p&gt;Explore the game cards, filters and fictional offers in the demo catalog.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>GREAT RHINO MEGAWAYS</title>
-      <link>https://examplesite.com/game/other/greatrhinomegaways/</link>
+      <link>//localhost:1313/games/other/greatrhinomegaways/</link>
       <pubDate>Thu, 21 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/greatrhinomegaways/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/greatrhinomegaways/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 1</title>
-      <link>https://examplesite.com/news/post1/</link>
+      <title>terms 1</title>
+      <link>//localhost:1313/legal/post1/</link>
       <pubDate>Thu, 21 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/news/post1/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/legal/post1/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>HOLMES AND THE STOLEN STONES</title>
-      <link>https://examplesite.com/game/other/holmes/</link>
+      <link>//localhost:1313/games/other/holmes/</link>
       <pubDate>Wed, 20 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/holmes/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/holmes/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/news/post6/</link>
+      <title>Meet the arcade collection</title>
+      <link>//localhost:1313/news/post6/</link>
       <pubDate>Wed, 20 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/news/post6/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/news/post6/</guid>
+      <description>&lt;p&gt;The arcade collection groups themed covers and demo game profiles in one place.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>DIVINE FORTUNE</title>
-      <link>https://examplesite.com/game/other/godsoffortune/</link>
+      <link>//localhost:1313/games/other/godsoffortune/</link>
       <pubDate>Tue, 19 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/godsoffortune/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/godsoffortune/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>DWARF MINE</title>
-      <link>https://examplesite.com/game/other/dwarfmine/</link>
+      <link>//localhost:1313/games/other/dwarfmine/</link>
       <pubDate>Mon, 18 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/dwarfmine/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/dwarfmine/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Releasethe Kraken</title>
-      <link>https://examplesite.com/game/other/releasethekraken/</link>
+      <link>//localhost:1313/games/other/releasethekraken/</link>
       <pubDate>Mon, 18 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/releasethekraken/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/releasethekraken/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/game/other/other/</link>
+      <link>//localhost:1313/games/other/other/</link>
       <pubDate>Sun, 17 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/other/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/other/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>CONTACT</title>
-      <link>https://examplesite.com/game/other/contact/</link>
+      <link>//localhost:1313/games/other/contact/</link>
       <pubDate>Sun, 17 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/contact/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/contact/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Ozwins Jackpots</title>
-      <link>https://examplesite.com/game/other/ozwinsjackpots/</link>
+      <link>//localhost:1313/games/other/ozwinsjackpots/</link>
       <pubDate>Sat, 16 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/ozwinsjackpots/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/ozwinsjackpots/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>VIKINGS GO BERZERK</title>
-      <link>https://examplesite.com/game/other/vikingsgoberzerk/</link>
+      <link>//localhost:1313/games/other/vikingsgoberzerk/</link>
       <pubDate>Sat, 16 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/vikingsgoberzerk/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/vikingsgoberzerk/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/game/other/live/</link>
+      <link>//localhost:1313/games/other/live/</link>
       <pubDate>Fri, 15 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/live/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/live/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>BOOK OF REBIRTH</title>
-      <link>https://examplesite.com/game/other/bookofrebirth/</link>
+      <link>//localhost:1313/games/other/bookofrebirth/</link>
       <pubDate>Fri, 15 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/bookofrebirth/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/bookofrebirth/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/game/other/bigbadwolf/</link>
+      <link>//localhost:1313/games/other/bigbadwolf/</link>
       <pubDate>Thu, 14 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/bigbadwolf/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/bigbadwolf/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>VALLEY OF THE GODS</title>
-      <link>https://examplesite.com/game/other/valleyofthegods/</link>
+      <link>//localhost:1313/games/other/valleyofthegods/</link>
       <pubDate>Wed, 13 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/valleyofthegods/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/valleyofthegods/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>RISE OF OLYMPUS</title>
-      <link>https://examplesite.com/game/other/riseofolympus/</link>
+      <link>//localhost:1313/games/other/riseofolympus/</link>
       <pubDate>Tue, 12 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/riseofolympus/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/riseofolympus/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>THE DOG HOUSE</title>
-      <link>https://examplesite.com/game/other/thedoghouse/</link>
+      <link>//localhost:1313/games/other/thedoghouse/</link>
       <pubDate>Mon, 11 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/thedoghouse/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/thedoghouse/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/game/other/table/</link>
+      <link>//localhost:1313/games/other/table/</link>
       <pubDate>Sun, 10 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/table/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/table/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>BIG BAD WOLF</title>
-      <link>https://examplesite.com/game/other/slot/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://examplesite.com/game/other/slot/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <link>//localhost:1313/games/other/slot/</link>
+      <pubDate>Sat, 09 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/games/other/slot/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>Tournament #26</title>
-      <link>https://examplesite.com/tournaments/tournament1/</link>
+      <title>Aurora Lounge Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_6/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://examplesite.com/tournaments/tournament1/</guid>
-      <description>PRIZES GAMES IN THIS TOURNAMENT </description>
+      <guid>//localhost:1313/affiliates/review/aff_6/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Aurora Lounge lounge.&lt;/p&gt;</description>
     </item>
-    
+    <item>
+      <title>Comet Club Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_2/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Comet Club lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Coral Vault Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_5/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_5/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Coral Vault lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Moonlit Arcade Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_3/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Moonlit Arcade lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Neon Rally</title>
+      <link>//localhost:1313/tournaments/tournament1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/tournaments/tournament1/</guid>
+      <description>&lt;p&gt;A practice tournament with virtual points.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nova Terrace Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_7/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_7/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Nova Terrace lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pixel Harbor Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_4/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_4/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Pixel Harbor lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quartz Room Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_1/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Quartz Room lounge.&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

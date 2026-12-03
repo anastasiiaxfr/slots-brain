@@ -1,0 +1,68 @@
+.provider-card-feature { display: block; }
+
+.provider-card-metrics {
+  container-type: inline-size;
+  padding: .65rem .4rem;
+  background: #172037;
+  color: #fff;
+
+  .provider-metrics {
+    grid-template-columns: repeat(3, minmax(max-content, 1fr));
+    gap: .25rem;
+
+    dt {
+      font-size: clamp(.65rem, 6cqi, .8rem);
+      white-space: nowrap;
+    }
+  }
+}
+
+.provider-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  margin: 0;
+  text-align: center;
+
+  dt {
+    font-size: .8rem;
+    overflow-wrap: anywhere;
+  }
+
+  dd {
+    margin: .25rem 0 0;
+    color: $main;
+    font-size: 1.3rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+  }
+}
+
+.provider-profile {
+  padding-top: 1.25rem;
+  padding-bottom: 2.5rem;
+
+  &__panel {
+    padding: clamp(1rem, 2.5vw, 1.75rem);
+    margin-top: 1rem;
+    border: 1px solid #e1e5ed;
+    background: #fff;
+    color: #20253a;
+
+    h2 {
+      margin: 0 0 .85rem;
+      font-size: 1.35rem;
+    }
+
+    .provider-metrics {
+      > div {
+        min-width: 0;
+        padding: .65rem .25rem;
+        background: #f3f5fa;
+      }
+
+      dd { color: #20253a; }
+    }
+  }
+}

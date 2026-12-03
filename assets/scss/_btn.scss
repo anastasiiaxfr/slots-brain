@@ -73,6 +73,7 @@ textarea.form-control{
 // Button Style
 
 .btn {
+	color: inherit;
 	font-size: 18px;
 	letter-spacing: .5px;
 	padding: 14px 35px;
@@ -259,7 +260,6 @@ textarea.form-control{
 		//text-transform: uppercase;
 		font-size: 18px;
 		font-weight: 600;
-		text-decoration: underline;
 		color: $green;
 		&:hover, &:focus, &:active {
 			text-decoration: none;
@@ -306,18 +306,13 @@ textarea.form-control{
 			font-size: 14px;
 			font-weight: 600;
 			line-height: 1;
-			text-decoration: underline;
 			color: $primary-color;
 		}
 	}
 	&-text {
 		color: inherit;
 		text-transform: uppercase;
-		border-bottom: 1.5px solid;
 		padding: 0;
-		&:hover, &:focus, &:active {
-			border-bottom-color: transparent;
-		}
 
 	}
 	&-bd {
@@ -489,7 +484,6 @@ textarea.form-control{
 		text-transform: uppercase;
 		font-size: 11px;
 		&:hover, &:active, &:focus {
-			text-decoration: underline;
 			color: $green;
 		}
 	}
@@ -544,7 +538,6 @@ textarea.form-control{
 		padding-top: 15px;
 		margin: 5px 5px;
 
-		border-radius: 3px;
 		@include theme(dark);
 
 		text-align: center;

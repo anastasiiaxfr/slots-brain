@@ -8,11 +8,11 @@ description : " "
 
 
 # page title background image for hero on single page
-bgImage : "images/news/bg-post-hero.jpg"
+bgImage : "images/demo/news.jpg"
 
 # thumb Images
 # first image will be shown in the news page item
-feature: "images/news/bg-post-thumb.jpg"
+feature: "images/demo/news.jpg"
 
 
 ---

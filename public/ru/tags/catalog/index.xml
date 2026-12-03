@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Catalog on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/ru/tags/catalog/</link>
+    <description>Recent content in Catalog on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/ru/tags/catalog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Тренировка перед «Неоновым ралли»</title>
+      <link>//localhost:1313/ru/news/post2/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post2/</guid>
+      <description>&lt;p&gt;Вымышленное «Неоновое ралли» показывает таблицу результатов и ежедневные испытания.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Как устроены карточки бонусов</title>
+      <link>//localhost:1313/ru/news/post5/</link>
+      <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post5/</guid>
+      <description>&lt;p&gt;Посмотрите, где отображаются примерные лимиты, промокоды и бесплатные вращения.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Три способа отфильтровать каталог</title>
+      <link>//localhost:1313/ru/news/post3/</link>
+      <pubDate>Sat, 23 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post3/</guid>
+      <description>&lt;p&gt;Подберите примеры игр по категории, студии или тематической подборке.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Знакомство с демокаталогом</title>
+      <link>//localhost:1313/ru/news/post1/</link>
+      <pubDate>Thu, 21 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post1/</guid>
+      <description>&lt;p&gt;Посмотрите, как в каталоге устроены карточки игр, фильтры и вымышленные предложения.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Новая аркадная подборка</title>
+      <link>//localhost:1313/ru/news/post6/</link>
+      <pubDate>Wed, 20 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post6/</guid>
+      <description>&lt;p&gt;В подборке собраны тематические обложки и демонстрационные карточки игр.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

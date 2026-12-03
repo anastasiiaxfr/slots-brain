@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ with .Site.LanguageCode }}{{ . }}{{ else }}en-US{{ end }}">
 {{ $data := index .Site.Data .Site.Language.Lang }}
+{{- block "initialize" . }}{{- end }}
 {{- partial "head.html" . -}}
 <body>
 	{{- partial "preloader.html" . -}}

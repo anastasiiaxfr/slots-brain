@@ -17,7 +17,7 @@
 
 	{{ $findUrl := slice }}
 
-	{{ range $index, $el := (split .URL "/") }}
+	{{ range $index, $el := (split .RelPermalink "/") }}
 	{{ if gt (len . ) 0 }}
 
 	{{ $findUrl = uniq ($findUrl | append .) }}

@@ -1,19 +1,50 @@
-<section class="row justify-content-center">
+{{ $cover := .Params.bg_image | default .Params.bgimage | default "images/demo/arcade-hero.jpg" }}
+{{ $casino := .Params.casinos }}
+<div class="bonus-review">
+  <header class="bonus-review__hero">
+    <img class="bonus-review__cover" src="{{ $cover | relURL }}" alt="" fetchpriority="high">
+    <div class="bonus-review__intro">
+      {{ with $casino }}
+        <p class="bonus-review__casino">{{ . }}</p>
+      {{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.bonus }}
+        {{ if ne . $.Title }}<p class="bonus-review__category">{{ . }}</p>{{ end }}
+      {{ end }}
 
-	<div class="col-12">
+      {{ if or .Params.percent .Params.bonus_val .Params.fs }}
+        <div class="bonus-review__offer">
+          {{ with .Params.percent }}<strong>{{ . }}</strong>{{ end }}
+          {{ range first 1 (.Params.bonus_val | default slice) }}
+            <span><small>{{ i18n "up-to" }}</small><strong>{{ .val }} <span>{{ .currency }}</span></strong></span>
+          {{ end }}
+          {{ with .Params.fs }}
+            <span><small>{{ i18n "fs" }}</small><strong>{{ . }}</strong></span>
+          {{ end }}
+        </div>
+      {{ end }}
+      {{ with .Description }}<p class="bonus-review__description">{{ . }}</p>{{ end }}
+    </div>
 
-		{{ partial "_bonus-table.html" . }}
+    {{ if or .Params.promocode .Params.site }}
+      <div class="bonus-review__ticket">
+        {{ with .Params.promocode }}
+          <div class="bonus-review__code">
+            <span>{{ i18n "promocode" }}</span>
+            <code>{{ . }}</code>
+          </div>
+        {{ end }}
+        {{ with .Params.site }}
+          <a class="bonus-review__action" href="#">{{ i18n "btn-get-bonus" }} <span aria-hidden="true">↗</span></a>
+        {{ end }}
+        <a class="bonus-review__terms-link" href="#bonus-terms">{{ i18n "tc" }} <span aria-hidden="true">↓</span></a>
+      </div>
+    {{ end }}
+  </header>
 
-	</div>
-</section>
-
-{{ if .Content }}
-<article class="col-md-8 mx-auto py-4 py-sm-5">
-	<h1 class="h4 text-uppercase"> {{ i18n "tc" }} </h1>
-	{{ partial "_show-more.html" . }}
-
-</article>
-{{ end }}
-
-
-
+  <section class="bonus-review__terms" aria-labelledby="bonus-terms">
+    <h2 id="bonus-terms">{{ i18n "tc" }}</h2>
+    {{ partial "_bonus-table.html" . }}
+    {{ with .Content }}<div class="bonus-review__prose">{{ . }}</div>{{ end }}
+  </section>
+</div>

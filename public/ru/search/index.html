@@ -1,12 +1,28 @@
 <!DOCTYPE html>
-<html lang="ru-ru"><head>
+<html lang="ru-ru">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+  
+  
+
+  
+  
+  
+
+  
+  
+  
+
   <meta charset="utf-8">
-  <title>Slotman Brain</title>
+  <title>Search result</title>
 
   <!-- mobile responsive meta -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  
   <meta name="description" content="This is meta description">
+
+
   
   <meta name="author" content="XFR">
 
@@ -20,26 +36,102 @@
   
   <link rel="stylesheet" href="/plugins/slick/slick-theme.css ">
   
-  <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.0.3/default/snipcart.css ">
+  <link rel="stylesheet" href="/plugins/icons-collection/font/flaticon.css ">
   
 
   <!-- Main Stylesheet -->
   
-  <link rel="stylesheet" href="https://examplesite.com/scss/style.min.css" integrity="" media="screen">
+  <link rel="stylesheet" href="//localhost:1313/scss/style.min.css" integrity="" media="screen">
 
   <!--Favicon-->
-<link rel="shortcut icon" href="fav/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="fav/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="fav/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="fav/favicon-16x16.png">
+  <link rel="shortcut icon" href="/fav/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/fav/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/fav/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/fav/favicon-16x16.png">
+  
+  <meta name="msapplication-TileColor" content="#2c3b62">
+  <meta name="theme-color" content="#2c3b62">
 
-<meta name="msapplication-TileColor" content="#da532c">
-<meta name="theme-color" content="#ffffff">
+  
+    
+      
+    
+  
+
+
+  <!--SEO-->
+  <meta property="og:type" content="website" /> 
+
+  <meta property="og:title" content="Search result | Slot Brain - The number one source for your casino news" />
+  <meta name="twitter:title" content="Search result | Slot Brain - The number one source for your casino news" />
+  <meta name="application-name" content="Search result | Slot Brain - The number one source for your casino news" />
+  <meta property="og:site_name" content="Slot_Brain" />
+
+  <meta property="og:description" content="This is meta description" />
+  <meta name="twitter:description" content="This is meta description" />
+
+  <meta name="url" content="/ru/search/" />
+  <meta name="twitter:url" content="/ru/search/" /> 
+  <meta property="og:url" content="/ru/search/" />
+
+  <meta property="og:locale" content="ru">
+  <meta name="language" content="Ru">
+  
+  <link rel="alternate" hreflang="ru" href="/ru/search/" title="Ru">
+  
+  <link rel="alternate" hreflang="en" href="/search/" title="En">
+  
+
+  
+  <meta property="og:image" content="/images/demo/arcade-hero.jpg" />
+  <meta name="twitter:image" content="/images/demo/arcade-hero.jpg" />
+  <meta name="twitter:image:src" content="/images/demo/arcade-hero.jpg" /> 
+  
+
+  <meta property="og:updated_time" content=2019-11-25T13:39:07&#43;0600 />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="//localhost:1313/sitemap.xml" /> 
+
+  
+  <link href="//localhost:1313/ru/search/index.xml" rel="alternate" type="application/rss+xml" title="Slot Brain - The number one source for your casino news" />
+  <link href="//localhost:1313/ru/search/index.xml" rel="feed" type="application/rss+xml" title="Slot Brain - The number one source for your casino news" />
+  
 
 
   
-<link rel="alternate" type="application/rss+xml" href="https://examplesite.com/ru/search/index.xml" title="Slotman Brain" />
-</head><body>
+  <link rel="alternate" type="application/rss+xml" href="//localhost:1313/ru/search/index.xml" title="Slot Brain - The number one source for your casino news" />
+  <script>
+    async function findCountry() {
+      try {
+        let response = await fetch('https://pro.ip-api.com/json/?fields=61439&key=I8UBVUsgUfkgf5j');
+        let data = await response.json();
+        currency = data.currency;
+        countryCode = data.countryCode;
+        countryName = data.country;
+
+        
+
+        let countryIs = document.getElementsByClassName('country');
+        for (let i = 0; i < countryIs.length; ++i) {
+          let item = countryIs[i];  
+          item.innerHTML = countryCode;
+        }
+
+        return (
+          currency, countryCode, countryName
+          );
+
+      }
+      catch(err){
+        
+      }
+    };
+    
+    findCountry().then(v => { 
+      countryCode;
+    });
+  </script>
+</head>
+<body>
 <!-- preloader start -->
 <div class="preloader">
   
@@ -51,198 +143,242 @@
   
 </div>
 <!-- preloader end -->
-<main class="page-wrap"><nav class="navbar navbar-expand-lg w-100 navigation  navbar-dark " id="navbar">
-  <div class="container">
-    <a class="navbar-brand" href="/ru"><img class="img-fluid" src="/images/logo-w.png " width="150"
-      alt="Slotman Brain"></a>
+<main class="page-wrap"><header class="header">
+  <nav class="navbar navbar-expand-lg w-100 navigation  navbar-dark " id="navbar">
+    <div class="container">
+      <a class="navbar-brand" href="//localhost:1313/"><img src="/images/logo-w.png "  height="40"
+        alt="Slot Brain - The number one source for your casino news"></a>
 
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-navbar"
-      aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+        <button class="navbar-toggler py-0 px-2" type="button" data-toggle="collapse" data-target="#main-navbar"
+        aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="ti-menu"></span>
+        <small class="ti-close d-none"></small>
+      </button>
 
-    <div class="collapse navbar-collapse " id="main-navbar">
-      <ul class="navbar-nav mx-auto">
+      <div class="collapse navbar-collapse " id="main-navbar">
+        <ul class="navbar-nav mx-auto">
+          
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="/ru/casinos/" role="button" data-toggle="dropdown" aria-haspopup="true"
+            aria-expanded="false">
+            Casinos <small class="ti-angle-down"></small>
+          </a>
+          <div class="dropdown-menu">
+            <nav>  
+              
+              <a class="dropdown-item" href="/ru/casinos/">All casinos</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/new/">New casinos</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/popular/">Popular casinos</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/mobile/">Mobile Casinos</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/crypto/">Crypto casinos</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/virtual/">Virtual Reality Casinos</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/jackpot/">Progressive Jackpots</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/live/">Live dealers</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/downloads/">Downloadable casinos</a>
+              
+              <a class="dropdown-item" href="/ru/casinos/braking-bad/">Casino Blacklist</a>
+              
+            </nav>
+          </div>
+        </li>
         
         
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="/ru/casinos/" role="button" data-toggle="dropdown" aria-haspopup="true"
-          aria-expanded="false">
-          Casinos <small class="ti-angle-down"></small>
-        </a>
-        <div class="dropdown-menu">
-          <nav>  
-            
-            <a class="dropdown-item" href="/ru/all-online-casinos/">All casinos</a>
-            
-            <a class="dropdown-item" href="/ru/casino-reviews/">Casino reviews</a>
-            
-            <a class="dropdown-item" href="/ru/downloadable-casinos/">Downloadable casinos</a>
-            
-            <a class="dropdown-item" href="/ru/mobile-casinos/">Mobile Casinos</a>
-            
-            <a class="dropdown-item" href="/ru/new-casinos/">New casinos</a>
-            
-          </nav>
-        </div>
-      </li>
-      
-      
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="/ru/games/" role="button" data-toggle="dropdown" aria-haspopup="true"
+            aria-expanded="false">
+            Games <small class="ti-angle-down"></small>
+          </a>
+          <div class="dropdown-menu">
+            <nav>  
+              
+              <a class="dropdown-item" href="/ru/games/">All games</a>
+              
+              <a class="dropdown-item" href="/ru/games/new/">New games</a>
+              
+              <a class="dropdown-item" href="/ru/games/popular/">Popular</a>
+              
+              <a class="dropdown-item" href="/ru/games/slot/">Slots</a>
+              
+              <a class="dropdown-item" href="/ru/games/roulette/">Roulette</a>
+              
+              <a class="dropdown-item" href="/ru/games/video-poker/">Video Poker</a>
+              
+              <a class="dropdown-item" href="/ru/games/black-jack/">Black Jack</a>
+              
+              <a class="dropdown-item" href="/ru/games/bingo/">Bingo</a>
+              
+              <a class="dropdown-item" href="/ru/games/baccarat/">Baccarat</a>
+              
+              <a class="dropdown-item" href="/ru/games/craps/">Craps</a>
+              
+              <a class="dropdown-item" href="/ru/games/keno/">Keno</a>
+              
+              <a class="dropdown-item" href="/ru/games/scratch/">Scratch games</a>
+              
+              <a class="dropdown-item" href="/ru/games/jackpot/">Jackpots</a>
+              
+              <a class="dropdown-item" href="/ru/games/table/">Table</a>
+              
+              <a class="dropdown-item" href="/ru/games/live/">Live</a>
+              
+              <a class="dropdown-item" href="/ru/games/other/">Other</a>
+              
+            </nav>
+          </div>
+        </li>
         
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="/ru/game/" role="button" data-toggle="dropdown" aria-haspopup="true"
-          aria-expanded="false">
-          Games <small class="ti-angle-down"></small>
-        </a>
-        <div class="dropdown-menu">
-          <nav>  
-            
-            <a class="dropdown-item" href="/ru/game/">All games</a>
-            
-            <a class="dropdown-item" href="/ru/game/jackpot/">Jackpots</a>
-            
-            <a class="dropdown-item" href="/ru/game/live/">Live</a>
-            
-            <a class="dropdown-item" href="/ru/game/new/">New games</a>
-            
-            <a class="dropdown-item" href="/ru/game/other/">Other</a>
-            
-            <a class="dropdown-item" href="/ru/game/popular/">Popular</a>
-            
-            <a class="dropdown-item" href="/ru/game/slot/">Slots</a>
-            
-            <a class="dropdown-item" href="/ru/game/table/">Table</a>
-            
-          </nav>
-        </div>
-      </li>
-      
-      
         
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="/ru/bonus/" role="button" data-toggle="dropdown" aria-haspopup="true"
-          aria-expanded="false">
-          Bonuses <small class="ti-angle-down"></small>
-        </a>
-        <div class="dropdown-menu">
-          <nav>  
-            
-            <a class="dropdown-item" href="/ru/bonus/">All bonuses</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">2nd deposit</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">3rd deposit</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">Bonus review</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">Cashback</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">Freespin</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">Match deposit</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">No deposit</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">Reload</a>
-            
-            <a class="dropdown-item" href="/ru/%20/">Welcome bonus</a>
-            
-          </nav>
-        </div>
-      </li>
-      
-      
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="/ru/bonus/" role="button" data-toggle="dropdown" aria-haspopup="true"
+            aria-expanded="false">
+            Bonuses <small class="ti-angle-down"></small>
+          </a>
+          <div class="dropdown-menu">
+            <nav>  
+              
+              <a class="dropdown-item" href="/ru/bonus/">All bonuses</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/welcome/">Welcome bonus</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/2nd-deposit/">2nd deposit</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/3rd-deposit/">3rd deposit</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/no-deposit/">No deposit</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/match-deposit/">Match deposit</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/reload/">Reload</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/cashback/">Cashback</a>
+              
+              <a class="dropdown-item" href="/ru/bonus/free-spins/">Freespin</a>
+              
+            </nav>
+          </div>
+        </li>
         
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="/ru/info/" role="button" data-toggle="dropdown" aria-haspopup="true"
-          aria-expanded="false">
-          Info <small class="ti-angle-down"></small>
-        </a>
-        <div class="dropdown-menu">
-          <nav>  
-            
-            <a class="dropdown-item" href="/ru/about/">About Us</a>
-            
-            <a class="dropdown-item" href="/ru/our-company/">Our company</a>
-            
-            <a class="dropdown-item" href="/ru/affiliates/">Affiliates</a>
-            
-            <a class="dropdown-item" href="/ru/faq/">Faq</a>
-            
-            <a class="dropdown-item" href="/ru/legal/">Legal</a>
-            
-          </nav>
-        </div>
-      </li>
-      
-      
         
-      <li class="nav-item">
-        <a class="nav-link" href="/ru/news">Blog &amp; News</a>
-      </li>
-      
-      
-    </ul>
-  </div>
-  
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="/ru/info/" role="button" data-toggle="dropdown" aria-haspopup="true"
+            aria-expanded="false">
+            Info <small class="ti-angle-down"></small>
+          </a>
+          <div class="dropdown-menu">
+            <nav>  
+              
+              <a class="dropdown-item" href="/ru/about/">About Us</a>
+              
+              <a class="dropdown-item" href="/ru/our-company/">Our company</a>
+              
+              <a class="dropdown-item" href="/ru/affiliates/">Affiliates</a>
+              
+              <a class="dropdown-item" href="/ru/affiliates/review/">Affiliates Review</a>
+              
+              <a class="dropdown-item" href="/ru/providers/">Providers</a>
+              
+              <a class="dropdown-item" href="/ru/legal/">Legal</a>
+              
+              <a class="dropdown-item" href="/ru/terms-and-conditions/">T&amp;C</a>
+              
+              <a class="dropdown-item" href="/ru/site-road/">Sitemap</a>
+              
+            </nav>
+          </div>
+        </li>
+        
+        
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="/ru/guide/" role="button" data-toggle="dropdown" aria-haspopup="true"
+            aria-expanded="false">
+            Guide <small class="ti-angle-down"></small>
+          </a>
+          <div class="dropdown-menu">
+            <nav>  
+              
+              <a class="dropdown-item" href="/ru/faq/">Faq</a>
+              
+              <a class="dropdown-item" href="/ru/knowledge/">Knowledge Base</a>
+              
+            </nav>
+          </div>
+        </li>
+        
+        
+      </ul>
+    </div>
+    
 
-  <ul class="top-menu list-inline mb-0 d-none d-lg-block" id="top-menu">
-    <li class="list-inline-item auth-form d-none">
-      <a href="#" class="auth-form-toggle"> Login
-      </a> / <a href="#" class="auth-form-toggle"> Register
-      </a>
-    </li>
+    <ul class="top-menu list-inline mb-0 d-none d-lg-block" id="top-menu">
+      <li class="list-inline-item auth-form d-none">
+        <a href="#" class="auth-form-toggle"> Login
+        </a> / <a href="#" class="auth-form-toggle"> Register
+        </a>
+      </li>
 
-    <li class="list-inline-item lang-menu">
+      <li class="list-inline-item lang-menu">
      
 
+     
+     
+     <div class="lang-switcher-wrap dropdown" >
+      
+      
+      <button class="lang-switcher dropdown-toggle mx-0 mx-sm-3" type="button" id="lang-nav" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" >
+        ru
+        <small class="ti-angle-down"></small>
+      </button>
+      <nav class="lang-switcher-nav dropdown-menu" aria-labelledby="lang-nav" id="select-language">
+        
+        
+        
+        
+        
+        
+        <button class="dropdown-item" id="ru" value="//localhost:1313/ru/search/" onClick="location = this.value;">Ru</button>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <button class="dropdown-item" id="en" value="//localhost:1313/search/" onClick="location = this.value;">En</button>
+        
+        
+        
+        
+      </nav>
+    </div>
+    
 
 
-<div class="lang-switcher-wrap dropdown" >
+  </li>
 
+  <li class="list-inline-item">
+    <a href="#" class="search_toggle" id="search-icon"><i class="ti-search"></i></a>
+  </li>
 
-<button class="lang-switcher dropdown-toggle mx-0 mx-sm-3" type="button" id="lang-nav" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" >
-ru
-<small class="ti-angle-down"></small>
-</button>
-<nav class="lang-switcher-nav dropdown-menu" aria-labelledby="lang-nav" id="select-language">
-
-
-
-
-
-
-<button class="dropdown-item" id="ru" value="https://examplesite.com/ru/search/" onClick="location = this.value;">Ru</button>
-
-
-
-
-
-
-
-
-
-
-
-
-
-<button class="dropdown-item" id="en" value="https://examplesite.com/search/" onClick="location = this.value;">En</button>
-
-
-
-
-</nav>
-</div>
-
-
-
-    </li>
-
-    <li class="list-inline-item">
-      <a href="#" class="search_toggle" id="search-icon"><i class="ti-search"></i></a>
-    </li>
-
-  </ul>
+</ul>
 </div>
 </nav>
 
@@ -251,32 +387,112 @@ ru
   <div class="overlay">
     <form action="/ru/search" class="search-form">
       <div class="container">
-        <div class="row">
-          <div class="col-md-10 col-9">
-            <input type="search" id="search-query" name="s" class="form-control" placeholder="Search..." />
-            <button type="submit" hidden></button>
-          </div>
-          <div class="col-md-2 col-3 text-right">
-            <div class="search_toggle toggle-wrap d-inline-block">
-              <img class="search-close" src="/ru/images/close.png" alt="+" />
-            </div>
-          </div>
-        </div>
+       <div class="search_toggle toggle-wrap">
+        <span class="search-close ti-close"></span>
       </div>
-    </form>
-  </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-10 col-9">
+          <input type="search" id="search-query" name="s" class="form-control" placeholder="Search..." />
+          <button type="submit" hidden></button>
+        </div>
+        
+      </div>
+    </div>
+  </form>
+</div>
 </div>
 
+</header>
 
-<section class="page-header " style="background-image: url('/images/backgrounds/header-bg.jpg'); color: ;">
+<section class="page-header " style="background-image: url('/images/backgrounds/header-bg.png'); color: ;">
   <div class="overly"></div>
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-6">
         <div class="content text-center">
-          <h1 class="mb-0">Contact</h1>
+          <h1 class="mb-0">Search result</h1>
          
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-9 page-breadcrumb py-3">
+        
+
+<nav aria-label="breadcrumb">
+	<ol class="breadcrumb" itemscope itemtype="http://schema.org/BreadcrumbList">
+	
+	<li class="breadcrumb-item" itemprop="itemListElement" itemscope
+		itemtype="http://schema.org/ListItem">
+
+		<a href="//localhost:1313/" itemprop="item" href="https://example.com/home">
+			<span itemprop="name">
+				Home
+			</span>
+			<meta itemprop="position" content="1" />
+		</a>
+
+	</li>
+
+	
+
+	
+	
+	
+	
+
+	
+
+	
+	
+	
+
+	
+
+	
+	
+	
+	
+
+	
+	
+
+	<li class="breadcrumb-item" itemprop="itemListElement" itemscope
+	itemtype="http://schema.org/ListItem">
+	
+
+		<a href="/ru/"  itemprop="item" href="https://example.com/page">
+			<span itemprop="name"> ru </span>
+			
+			<meta itemprop="position" content="2" />
+		</a>
+	</li>
+	
+
+	<li class="breadcrumb-item" itemprop="itemListElement" itemscope
+	itemtype="http://schema.org/ListItem">
+	
+
+		<a href="/ru/search/"  itemprop="item" href="https://example.com/page">
+			<span itemprop="name"> search </span>
+			
+			<meta itemprop="position" content="3" />
+		</a>
+	</li>
+	
+
+
+</nav>
+
+
+
+
       </div>
     </div>
   </div>
@@ -285,23 +501,1599 @@ ru
 <section class="section">
   <div class="container">
     <div class="row justify-content-center">
-      <div class="col-lg-10">
+
+      <article class="col-lg-9">
         <div id="search-results"></div>
+
+
         <script id="search-result-template" type="text/x-js-template">
+
           <div class="py-4 border-bottom" id="summary-${key}">
-            <h4><a href="${link}">${title}</a></h4>
-            <p>${snippet}</p>
+            <h4 class="h5"><a href="${link}">${title}</a></h4>
+            <p class="mb-0 pr-3"><a href="${link}">${snippet}</a> <a href="${link}" class="btn-link-sm"> Read more... </a></p>
+            
             ${ isset tags }<p>Tags: ${tags}</p>${ end }
             ${ isset categories }<p>Categories: ${categories}</p>${ end }
           </div>
+
         </script>
-      </div>
+
+        <section class="my-4">
+          
+<section class="d-flex align-items-center justify-content-center  justify-sm-content-between  flex-wrap">
+
+  <div class="d-flex align-items-center justify-content-between my-1 w-xl-50">
+    <a href="//localhost:1313/" class="btn-link-sm mr-4"> 
+      <small class="ti-angle-left"></small>
+      <span class="ml-2">
+
+       Go Back
+
+     </span> 
+   </a>
+
+   <a href="../" class="btn-link-sm"> 
+    <span class="mr-2">
+
+      Go to Home
+
+    </span> 
+    <small class="ti-angle-right"></small>
+  </a>
+</div>
+
+
+
+
+</section>   
+
+
+        </section>
+        <section>
+          <hr>
+           <section>
+          <div class="container px-0">
+            <div class="row">
+
+              <article class="col-sm-6 col-md-6 col-lg-6 mt-4">
+                <h2 class="h5 text-uppercase mt-0 mb-2"> Latest news </h2>
+                
+                
+
+                
+                <div class="box-inline my-3">
+
+                  <a href="//localhost:1313/ru/news/post5/" class="box-inline-pic d-none d-sm-block col-lg-3 col-12 mb-2 mb-lg-0">
+                    <img src="/images/demo/news.jpg" alt="Как устроены карточки бонусов">
+    
+  </a>
+  <a href="//localhost:1313/ru/news/post5/" class="box-inline-content  col-lg-9 col-12 px-0 pl-lg-3">
+   <span class="box-meta"> 
+      <b class="text-uppercase"> popular </b> |
+     <b>2019-11-24 13:39</b>
+   </span>
+   <h3 class="box-inline-title"> Как устроены карточки бонусов </h3>
+   <p> <p>Посмотрите, где отображаются примерные лимиты, промокоды и бесплатные вращения.</p>
+<p>Все примеры в этой …</p> <span class="box-more-text"> Read more </span> </p> 
+
+ </a>
+</div>
+
+
+                
+                <div class="box-inline my-3">
+
+                  <a href="//localhost:1313/ru/news/post3/" class="box-inline-pic d-none d-sm-block col-lg-3 col-12 mb-2 mb-lg-0">
+                    <img src="/images/demo/news.jpg" alt="Три способа отфильтровать каталог">
+    
+  </a>
+  <a href="//localhost:1313/ru/news/post3/" class="box-inline-content  col-lg-9 col-12 px-0 pl-lg-3">
+   <span class="box-meta"> 
+      <b class="text-uppercase"> popular </b> |
+     <b>2019-11-23 13:39</b>
+   </span>
+   <h3 class="box-inline-title"> Три способа отфильтровать каталог </h3>
+   <p> <p>Подберите примеры игр по категории, студии или тематической подборке.</p>
+<p>Все примеры в этой записи …</p> <span class="box-more-text"> Read more </span> </p> 
+
+ </a>
+</div>
+
+
+                
+
+</article>
+
+<article class="col-sm-6 col-md-6 col-lg-6 mt-4">
+  <h2 class="h5 text-uppercase mt-0 mb-2"> New blog posts </h2>
+  
+  
+  <div class="box-inline flex-wrap my-3">
+
+    <a href="//localhost:1313/ru/news/post2/" class="box-inline-pic d-none d-sm-block col-lg-3 col-12 mb-2 mb-lg-0">
+      <img src="/images/demo/news.jpg" alt="Тренировка перед «Неоновым ралли»">
+   
+  </a>
+  <a href="//localhost:1313/ru/news/post2/" class="box-inline-content col-lg-9 col-12 px-0 pl-lg-3">
+   <span class="box-meta"> 
+      <b class="text-uppercase"> popular </b> |
+     <b>2019-11-25 13:39</b>
+   </span>
+   <h3 class="box-inline-title"> Тренировка перед «Неоновым ралли» </h3>
+   <p> <p>Вымышленное «Неоновое ралли» показывает таблицу результатов и ежедневные испытания.</p>
+<p>Все примеры в …</p> <span class="box-more-text"> Read more </span> </p> 
+
+ </a>
+</div>
+
+
+  
+
+  
+
+  
+  <div class="box-inline flex-wrap my-3">
+
+    <a href="//localhost:1313/ru/news/post4/" class="box-inline-pic d-none d-sm-block col-lg-3 col-12 mb-2 mb-lg-0">
+      <img src="/images/demo/news.jpg" alt="Что внутри Aurora Lounge">
+   
+  </a>
+  <a href="//localhost:1313/ru/news/post4/" class="box-inline-content col-lg-9 col-12 px-0 pl-lg-3">
+   <span class="box-meta"> 
+      <b class="text-uppercase"> blog </b> |
+     <b>2019-11-22 13:39</b>
+   </span>
+   <h3 class="box-inline-title"> Что внутри Aurora Lounge </h3>
+   <p> <p>В карточке вымышленного клуба показаны примеры способов оплаты и заметки для обзора.</p>
+<p>Все примеры в …</p> <span class="box-more-text"> Read more </span> </p> 
+
+ </a>
+</div>
+
+
+</article>
+</div>
+</div>
+</section>
+        </section>
+
+      </article>
+      <aside class="col-lg-3">
+       
+
+
+
+
+
+<section class="widget widget-categories mb-5">
+
+
+  <div class="filters" id="filters-bonuses">
+    
+    <nav class="filters-item">
+      <div class="filters-header" id="filters-target-1">
+        <h2 class="my-2">
+          <button class="widget-title h5 my-0 p-0" type="button" data-toggle="collapse" data-target="#filters-1" aria-expanded="true" aria-controls="filters-1">
+           Bonuses by Type
+
+           <small class="ti-angle-down"></small>
+         </button>
+       </h2>
+     </div>
+
+     <div id="filters-1" class="collapse show" aria-labelledby="filters-target-1" data-parent="#filters-bonuses">
+      <div class="filters-body">
+
+
+        
+        
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+
+         
+
+        
+        
+
+
+        <ul class="list-unstyled">
+
+          
+          
+
+          <li>
+            <a class="filters-filter d-lg-flex justify-content-between"
+            href="/bonus/2nd-deposit/">
+            2nd deposit
+            <span>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              4
+            </span>
+          </a>
+        </li>  
+        
+          
+
+          <li>
+            <a class="filters-filter d-lg-flex justify-content-between"
+            href="/bonus/3rd-deposit/">
+            3rd deposit
+            <span>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              2
+            </span>
+          </a>
+        </li>  
+        
+          
+
+          <li>
+            <a class="filters-filter d-lg-flex justify-content-between"
+            href="/bonus/cashback/">
+            Cashback
+            <span>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              1
+            </span>
+          </a>
+        </li>  
+        
+          
+
+          <li>
+            <a class="filters-filter d-lg-flex justify-content-between"
+            href="/bonus/free-spins/">
+            Free spins
+            <span>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              1
+            </span>
+          </a>
+        </li>  
+        
+          
+
+          <li>
+            <a class="filters-filter d-lg-flex justify-content-between"
+            href="/bonus/match-deposit/">
+            Match deposit
+            <span>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              1
+            </span>
+          </a>
+        </li>  
+        
+          
+
+          <li>
+            <a class="filters-filter d-lg-flex justify-content-between"
+            href="/bonus/no-deposit/">
+            No deposit
+            <span>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              1
+            </span>
+          </a>
+        </li>  
+        
+          
+
+          <li>
+            <a class="filters-filter d-lg-flex justify-content-between"
+            href="/bonus/reload/">
+            Reload
+            <span>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              1
+            </span>
+          </a>
+        </li>  
+        
+
+      </ul>
+
+
     </div>
   </div>
+</nav>
+
+
+<hr>
+
+<nav class="filters-item">
+  <div class="filters-header" id="filters-target-games">
+    <h2 class="my-2">
+      <button class="widget-title h5 my-0 p-0" type="button" data-toggle="collapse" data-target="#filters-games" aria-expanded="true" aria-controls="filters-games">
+        Games by Types  
+        <small class="ti-angle-down"></small>
+      </button>
+    </h2>
+  </div>
+
+
+
+  <div id="filters-games" class="collapse show" aria-labelledby="filters-target-games" data-parent="#filters-bonuses">
+    <div class="filters-body">
+
+      
+      
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+
+       
+
+      
+      
+
+      <ul class="list-unstyled">
+        
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/jackpot/">
+          Jackpot
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/live/">
+          Live
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            2
+          </span>
+        </a>
+      </li>  
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/new/">
+          New
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            8
+          </span>
+        </a>
+      </li>  
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/other/">
+          Other
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/popular/">
+          Popular
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            8
+          </span>
+        </a>
+      </li>  
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/slot/">
+          Slot
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/table/">
+          Table
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/games/tops/">
+          Tops
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+      
+    </ul>
+
+  </div>
+</div>
+
+
+</nav>
+
+
+<hr>
+
+
+<nav class="filters-item">
+  <div class="filters-header" id="filters-target-casinos">
+    <h2 class="my-2">
+      <button class="widget-title h5 my-0 p-0" type="button" data-toggle="collapse" data-target="#filters-casinos" aria-expanded="true" aria-controls="filters-casinos">
+        Casinos by Types   
+        <small class="ti-angle-down"></small>
+      </button>
+    </h2>
+  </div>
+
+  <div id="filters-casinos" class="collapse show" aria-labelledby="filters-target-casinos" data-parent="#filters-bonuses">
+    <div class="filters-body">
+
+
+      
+
+      
+     
+      
+
+       
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+      
+     
+      
+
+       
+      
+
+       
+      
+      
+      
+
+     
+      <ul class="list-unstyled">
+
+        
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/casinos/big-brand/">
+          Big brand
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            3
+          </span>
+        </a>
+      </li>  
+
+
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/casinos/braking-bad/">
+          Braking bad
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+
+
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/casinos/crypto/">
+          Crypto
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            7
+          </span>
+        </a>
+      </li>  
+
+
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/casinos/downloads/">
+          Downloads
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            2
+          </span>
+        </a>
+      </li>  
+
+
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/casinos/instant-play/">
+          Instant play
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+
+
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/casinos/mobile/">
+          Mobile
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            9
+          </span>
+        </a>
+      </li>  
+
+
+      
+        
+
+        <li>
+          <a class="filters-filter d-lg-flex justify-content-between"
+          href="/casinos/sports/">
+          Sports
+          <span>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            1
+          </span>
+        </a>
+      </li>  
+
+
+      
+    </ul>
+
+
+  </div>
+</div>
+</nav>
+
+
+</div>
+
+
+     </aside>
+   </div>
+ </div>
 </section>
 
 
-   		 </main><button class="btn-top"><i class="ti-angle-up"></i></button>
+	</main><button class="btn-top"><i class="ti-angle-up"></i></button>
 
 <footer class="footer py-0">
 
@@ -314,7 +2106,7 @@ ru
 
          <form action="#" method="POST" class="subscribe-form justify-content-center mt-2 mt-xl-0">
           <input type="email" placeholder="Your email" id="subscribe-form-email">
-          <button type="submit w-100 w-xl-auto mt-md-2 mt-0">Subscribe</button>
+          <button type="submit">Subscribe</button>
         </form>
 
         
@@ -323,29 +2115,37 @@ ru
         <div class="">
           
           <h5 class="d-none">Follow us:</h5>
-          <nav class="soc">
+          <nav class="soc soc-btn">
+
+          
 
             
 
-            <a href="#"><i class="soc-icon ti-facebook"></i></a>
+	<div class="soc social_share-block">
+		<button class="soc-icon social_share" data-type="fb" title="Facebook">
+			<i class="flaticon-facebook"></i>
+		</button>
+		<button class="soc-icon social_share" data-type="twitter" title="Twitter">
+			<i class="flaticon-twitter"></i>
+		</button>
+		
+		<button class="soc-icon social_share" data-type="skype" title="Skype"> 
+			<i class="flaticon-skype"></i>
+			
+		</button>
+		<button class="soc-icon social_share" data-type="telegram" title="Telegram"> 
+			<i class="flaticon-telegram"></i>
 
-            
+		</button>
+		
+		
+		<button class="soc-icon social_share" data-type="email" title="Email"> 
+			<i class="flaticon-email"></i>
 
-            <a href="#"><i class="soc-icon ti-youtube"></i></a>
+		</button>
+	</div>
 
-            
 
-            <a href="#"><i class="soc-icon ti-instagram"></i></a>
-
-            
-
-            <a href="mailto:support@slotman.com"><i class="soc-icon ti-email"></i></a>
-
-            
-
-            <a href="#"><i class="soc-icon ti-skype"></i></a>
-
-            
 
 
           </nav>
@@ -369,32 +2169,28 @@ ru
 
       </div>
 
-      <div class="d-none">
-        <div class="footer-widget">
-          <h4 class="mb-4">Games</h4>
-        </div>
-      </div>
+
 
     </div>
 
     <div class="row justify-content-center align-items-center text-center">
 
-      <a class="navbar-brand mb-2 mb-lg-0" href="/ru"><img class="img-fluid" src=" /images/logo-w.png  "
-        alt="Slotman Brain"></a>
+      <a class="navbar-brand mb-2 mb-lg-0" href="//localhost:1313/"><img class="img-fluid" src=" /images/logo-w.png  "
+        alt="Slot Brain - The number one source for your casino news"></a>
 
         <ul class="footer-nav my-0">
           
-          <li><a href="/ru/game">Games</a></li>
+          <li><a href="/ru/games">Games</a></li>
           
           <li><a href="/ru/casinos">Casinos</a></li>
           
           <li><a href="/ru/bonus">Bonuses</a></li>
           
-          <li><a href="/ru/providers">Providers</a></li>
+          <li><a href="/ru/info">Info</a></li>
           
-          <li><a href="/ru/about">About</a></li>
+          <li><a href="/ru/news">News</a></li>
           
-          <li><a href="/ru/faq">Faq</a></li>
+          <li><a href="/ru/guide">Guide</a></li>
           
           <li><a href="/ru/terms-and-conditions">T&amp;C</a></li>
           
@@ -425,7 +2221,26 @@ ru
 
 
 
-<div hidden id="snipcart" data-api-key="ZDgxY2ZiM2EtMWRmMi00M2ZkLWI1MDAtNzA2MDc0Y2Q1MzJlNjM3MTAzNDIwOTQ1NDA4NjM4"></div>
+
+  <!-- plugins -->
+  
+  <link rel="stylesheet" href="/plugins/bootstrap/bootstrap.min.css ">
+  
+  <link rel="stylesheet" href="/plugins/themify-icons/themify-icons.css ">
+  
+  <link rel="stylesheet" href="/plugins/slick/slick.css ">
+  
+  <link rel="stylesheet" href="/plugins/slick/slick-theme.css ">
+  
+  <link rel="stylesheet" href="/plugins/icons-collection/font/flaticon.css ">
+  
+
+  <!-- Main Stylesheet -->
+  
+  <link rel="stylesheet" href="//localhost:1313/scss/style.min.css" integrity="" media="screen">
+  
+
+
 
 
 
@@ -438,52 +2253,58 @@ ru
 
 <script src="/plugins/slick/slick.min.js"></script>
 
-<script src="https://cdn.snipcart.com/themes/v3.0.3/default/snipcart.js"></script>
-
-<script src="/plugins/instafeed-js/instafeed.min.js"></script>
-
 <script src="/plugins/search/fuse.min.js"></script>
 
 <script src="/plugins/search/mark.js"></script>
 
 <script src="/plugins/search/search.js"></script>
 
+<script src="/plugins/js-share/src/jsshare.js"></script>
 
 
-<script src="https://examplesite.com/js/script.min.js"></script>
 
-<script>
-  (function (i, s, o, g, r, a, m) {
-    i['GoogleAnalyticsObject'] = r;
-    i[r] = i[r] || function () {
-      (i[r].q = i[r].q || []).push(arguments)
-    }, i[r].l = 1 * new Date();
-    a = s.createElement(o),
-    m = s.getElementsByTagName(o)[0];
-    a.async = 1;
-    a.src = g;
-    m.parentNode.insertBefore(a, m)
-  })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-  ga('create', '', 'auto');
-  ga('send', 'pageview');
-</script>
+<script src="//localhost:1313/js/script.min.js"></script>
 
 
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCvWguaJFu6BKQaesn9UGSgtXILZYKNAA4&amp;callback=initMap" async="" defer=""></script>
 
 
-<script>
-  $(document).ready(function(){
 
-    $btnToTop = $('.btn-top');
-    $(window).on('scroll', function() {
-      if ($(window).scrollTop() >= 100) $btnToTop.fadeIn();
-      else $btnToTop.fadeOut();
+
+
+
+
+
+  
+
+
+  
+  
+
+  
+ 
+  
+
+
+
+  
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCvWguaJFu6BKQaesn9UGSgtXILZYKNAA4&amp;callback=initMap" async="" defer=""></script> 
+
+
+  <script>
+    $(document).ready(function(){
+
+      $btnToTop = $('.btn-top');
+      $(window).on('scroll', function() {
+        if ($(window).scrollTop() >= 100) $btnToTop.fadeIn();
+        else $btnToTop.fadeOut();
+      });
+      $btnToTop.on('click', function() {
+        $('html').animate({scrollTop: 0}, 900);
+      });
+
     });
-    $btnToTop.on('click', function() {
-      $('html').animate({scrollTop: 0}, 900);
-    });
 
-  });
-</script></body>
+  </script>
+</body>
 </html>
+

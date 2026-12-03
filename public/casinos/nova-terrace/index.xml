@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nova Terrace on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/casinos/nova-terrace/</link>
+    <description>Recent content in Nova Terrace on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/casinos/nova-terrace/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reload Bonus</title>
+      <link>//localhost:1313/bonus/promo2/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/bonus/promo2/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nova Terrace Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_7/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_7/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Nova Terrace lounge.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

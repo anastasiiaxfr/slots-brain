@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Braking Bad on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/casinos/braking-bad/</link>
+    <description>Recent content in Braking Bad on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="//localhost:1313/casinos/braking-bad/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Aurora Lounge</title>
+      <link>//localhost:1313/casinos/casino_1/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_1/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Aurora Lounge lounge.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

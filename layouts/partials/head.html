@@ -52,11 +52,12 @@
   <meta name="msapplication-TileColor" content="#2c3b62">
   <meta name="theme-color" content="#2c3b62">
 
-  {{ $paginator := .Paginator }}
-  {{ if $paginator }}
-  {{ if gt $paginator.PageNumber 1 }}
-  <link itemprop="url" rel="canonical" href="{{ $paginator.URL | relLangURL }}/">
-  {{ end }}
+  {{ if in (slice "home" "section" "taxonomy" "term") .Kind }}
+    {{ with .Paginator }}
+      {{ if gt .PageNumber 1 }}
+        <link itemprop="url" rel="canonical" href="{{ .URL }}">
+      {{ end }}
+    {{ end }}
   {{ end }}
 
 

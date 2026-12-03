@@ -1,69 +1,61 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>All News on Slotman Brain</title>
-    <link>https://examplesite.com/ru/news/</link>
-    <description>Recent content in All News on Slotman Brain</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>All News on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/ru/news/</link>
+    <description>Recent content in All News on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
     <language>ru-ru</language>
     <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
-    
-	<atom:link href="https://examplesite.com/ru/news/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <atom:link href="//localhost:1313/ru/news/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/ru/news/post2/</link>
+      <title>Тренировка перед «Неоновым ралли»</title>
+      <link>//localhost:1313/ru/news/post2/</link>
       <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/ru/news/post2/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/ru/news/post2/</guid>
+      <description>&lt;p&gt;Вымышленное «Неоновое ралли» показывает таблицу результатов и ежедневные испытания.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/ru/news/post5/</link>
+      <title>Как устроены карточки бонусов</title>
+      <link>//localhost:1313/ru/news/post5/</link>
       <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/ru/news/post5/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/ru/news/post5/</guid>
+      <description>&lt;p&gt;Посмотрите, где отображаются примерные лимиты, промокоды и бесплатные вращения.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/ru/news/post3/</link>
+      <title>Три способа отфильтровать каталог</title>
+      <link>//localhost:1313/ru/news/post3/</link>
       <pubDate>Sat, 23 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/ru/news/post3/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/ru/news/post3/</guid>
+      <description>&lt;p&gt;Подберите примеры игр по категории, студии или тематической подборке.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/ru/news/post4/</link>
+      <title>Что внутри Aurora Lounge</title>
+      <link>//localhost:1313/ru/news/post4/</link>
       <pubDate>Fri, 22 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/ru/news/post4/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/ru/news/post4/</guid>
+      <description>&lt;p&gt;В карточке вымышленного клуба показаны примеры способов оплаты и заметки для обзора.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 1</title>
-      <link>https://examplesite.com/ru/news/post1/</link>
+      <title>Знакомство с демокаталогом</title>
+      <link>//localhost:1313/ru/news/post1/</link>
       <pubDate>Thu, 21 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/ru/news/post1/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/ru/news/post1/</guid>
+      <description>&lt;p&gt;Посмотрите, как в каталоге устроены карточки игр, фильтры и вымышленные предложения.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
     </item>
-    
     <item>
-      <title>News post 2</title>
-      <link>https://examplesite.com/ru/news/post6/</link>
-      <pubDate>Wed, 20 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/ru/news/post6/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <title>News post 2-(copy) TEST</title>
+      <link>//localhost:1313/ru/news/news-post-2-copy/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/news/news-post-2-copy/</guid>
+      <description>&lt;p&gt;Bla-bla-woohoo!&lt;br&gt;&#xA;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
+    <item>
+      <title>Новая аркадная подборка</title>
+      <link>//localhost:1313/ru/news/post6/</link>
+      <pubDate>Wed, 20 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post6/</guid>
+      <description>&lt;p&gt;В подборке собраны тематические обложки и демонстрационные карточки игр.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>

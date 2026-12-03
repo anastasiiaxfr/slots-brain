@@ -1,24 +1,96 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>EGT on Slotman Brain</title>
-    <link>https://examplesite.com/providers/egt/</link>
-    <description>Recent content in EGT on Slotman Brain</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>EGT on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/providers/egt/</link>
+    <description>Recent content in EGT on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 24 Nov 2019 13:39:07 +0600</lastBuildDate>
-    
-	<atom:link href="https://examplesite.com/providers/egt/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/providers/egt/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Aurora Lounge</title>
+      <link>//localhost:1313/casinos/casino_1/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_1/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Aurora Lounge lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Blue Nebula</title>
+      <link>//localhost:1313/casinos/casino_9/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_9/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Blue Nebula lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Copper Orbit</title>
+      <link>//localhost:1313/casinos/casino_8/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_8/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Copper Orbit lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lunar Junction</title>
+      <link>//localhost:1313/casinos/casino_11/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_11/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Lunar Junction lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Moonlit Arcade</title>
+      <link>//localhost:1313/casinos/casino/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Moonlit Arcade lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nova Terrace</title>
+      <link>//localhost:1313/casinos/casino_6/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_6/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Nova Terrace lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pixel Harbor</title>
+      <link>//localhost:1313/casinos/casino_2/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_2/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Pixel Harbor lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quartz Room</title>
+      <link>//localhost:1313/casinos/casino_7/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_7/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Quartz Room lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Starling Hall</title>
+      <link>//localhost:1313/casinos/casino_13/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_13/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Starling Hall lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Velvet Circuit</title>
+      <link>//localhost:1313/casinos/casino_12/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_12/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Velvet Circuit lounge.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Violet Pier</title>
+      <link>//localhost:1313/casinos/casino_10/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/casinos/casino_10/</guid>
+      <description>&lt;p&gt;A sample review of the fictional Violet Pier lounge.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>JOHN HUNTER AND THE BOOK OF TUT</title>
-      <link>https://examplesite.com/game/other/johnhunterandthebookoftut/</link>
+      <link>//localhost:1313/games/other/johnhunterandthebookoftut/</link>
       <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/game/other/johnhunterandthebookoftut/</guid>
-      <description>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante.</description>
+      <guid>//localhost:1313/games/other/johnhunterandthebookoftut/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

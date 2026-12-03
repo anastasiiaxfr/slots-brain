@@ -1,7 +1,7 @@
 ---
 title: "BIG BAD WOLF"
 # meta description
-description : " "
+description: "A sample game profile in the demo catalog."
 
 date: 2019-11-17T13:39:07+06:00
 draft: false
@@ -17,7 +17,7 @@ geo_resrticted : ["UA"]
 demoUrl: "https://slotman-redirector.site/games/"
 
 # page title background image
-bgImage : "images/backgrounds/header-bg.jpg"
+bgImage : "images/backgrounds/header-bg.png"
 
 # Images
 # first image will be shown in the product page

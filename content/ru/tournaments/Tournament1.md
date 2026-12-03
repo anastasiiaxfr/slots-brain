@@ -1,32 +1,30 @@
 ---
 draft: false
 type: tournament
-description : "Ledies watch for smart girl."
+description: "Тренировочный турнир с виртуальными очками."
 
-title: "Tournament #26"
-content : "Hurry up! Limited time offer. Grab ot now!"
-subtitle : "Prize: 1500 EUR"
+title: "Неоновое ралли"
+content: "Тренировочный турнир с виртуальными очками."
+subtitle: "Призовой фонд: 1 500 очков"
 
 # set timer
-timerYear: 2020
-timerMonth: 09
-timerDay: 01
+timerYear: 2027
+timerMonth: 1
+timerDay: 15
 timerHour: 12
 
 # button
-btnLabel : "More info"
+btnLabel: "Подробнее"
 
 # Info
-prize: "1500 eur"
+prize: "1 500"
 
 
-info: "Simply collect points in qualifying slot games between 20/07/2020 09:00 GMT and 25/07/2020 08:59 GMT and Top 20 players with most points will share €1,500 prize pool! Wager of €1 real money equals 1 point. Win criteria: by Bet - The winner is the one with the biggest sum of bets (in money equivalent). Good luck!"
+info: "Тренировочный турнир с виртуальными очками."
 
 # use jpg for single pg bg 
-BgImage: "images/bonuses/bg1.jpg"
+BgImage: "images/demo/arcade-hero.jpg"
 
 ---
 
-# PRIZES
-
-# GAMES IN THIS TOURNAMENT
+Тренировочный турнир с виртуальными очками.

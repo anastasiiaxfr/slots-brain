@@ -5,11 +5,11 @@
 {{ $pagesCasinos := where .Site.RegularPages "Type" "casino" }}
 
 
-<div class="col-sm-12 px-0">
+<div class="casino-card col-sm-12 px-0">
 	<!-- casino item -->
 	<figure class="box row mx-0 my-3">
 		<a class="box-poster col-lg-3 px-0" href="{{ .RelPermalink | urlize }}">
-			<img src="{{ `/images/providers/`}}{{ .Title | urlize }}{{`.png`}}" alt="{{ .Title | title }}">
+			<img src="{{ .Params.feature | default "images/demo/lounge.jpg" | relURL }}" alt="{{ .Title }}">
 		</a>
 
 		<figcaption class="box-content col-lg-9 row mx-0 align-items-center">

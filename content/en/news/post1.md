@@ -1,30 +1,26 @@
 ---
-title: "News post 1"
+title: "A tour of the demo catalog"
 date: 2019-11-21T13:39:07+06:00
 draft: false
 type: news
 
 # meta description
-description : "Ledies watch for smart girl."
+description: "Explore the game cards, filters and fictional offers in the demo catalog."
 
 
 # page title background image for hero on single page
-bgImage : "images/news/bg-post-hero.jpg"
+bgImage : "images/demo/news.jpg"
 
 # thumb Images
 # first image will be shown in the news page item
-feature: "images/news/bg-post-thumb.jpg"
+feature: "images/demo/news.jpg"
 
 # categories
 categories : ["news"]
-tags : ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6"]
+tags: ["demo", "catalog"]
 
 ---
 
-Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
+Explore the game cards, filters and fictional offers in the demo catalog.
 
-#### Product Features
-
-* Mapped with 3M™ Thinsulate™ Insulation [40G Body / Sleeves / Hood]
-* Embossed Taffeta Lining
-* DRYRIDE Durashell™ 2-Layer Oxford Fabric [10,000MM, 5,000G]
+All examples in this post are fictional.

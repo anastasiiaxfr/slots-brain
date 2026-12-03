@@ -1,150 +1,138 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>All Game Providers on Slotman Brain</title>
-    <link>https://examplesite.com/providers/</link>
-    <description>Recent content in All Game Providers on Slotman Brain</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>All Game Providers on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/providers/</link>
+    <description>Recent content in All Game Providers on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
-    
-	<atom:link href="https://examplesite.com/providers/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/providers/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>EGT</title>
-      <link>https://examplesite.com/providers/egt/</link>
-      <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/egt/</guid>
+      <title>Big Time Gaming</title>
+      <link>//localhost:1313/providers/big-time-gaming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/big-time-gaming/</guid>
       <description></description>
     </item>
-    
-    <item>
-      <title>iSoftBet</title>
-      <link>https://examplesite.com/providers/isoftbet/</link>
-      <pubDate>Sat, 23 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/isoftbet/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Rival</title>
-      <link>https://examplesite.com/providers/rival/</link>
-      <pubDate>Fri, 22 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/rival/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Yggdrasil Gaming</title>
-      <link>https://examplesite.com/providers/yggdrasil-gaming/</link>
-      <pubDate>Thu, 21 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/yggdrasil-gaming/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Playtech</title>
-      <link>https://examplesite.com/providers/playtech/</link>
-      <pubDate>Wed, 20 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/playtech/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Thunderkick</title>
-      <link>https://examplesite.com/providers/thunderkick/</link>
-      <pubDate>Tue, 19 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/thunderkick/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>NetEnt</title>
-      <link>https://examplesite.com/providers/netent/</link>
-      <pubDate>Mon, 18 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/netent/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Merkur Slots</title>
-      <link>https://examplesite.com/providers/merkur-slots/</link>
-      <pubDate>Sun, 17 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/merkur-slots/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Microgaming</title>
-      <link>https://examplesite.com/providers/microgaming/</link>
-      <pubDate>Sun, 17 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/microgaming/</guid>
-      <description></description>
-    </item>
-    
     <item>
       <title>Blueprint Gaming</title>
-      <link>https://examplesite.com/providers/blueprint-gaming/</link>
-      <pubDate>Sat, 16 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/blueprint-gaming/</guid>
+      <link>//localhost:1313/providers/blueprint-gaming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/blueprint-gaming/</guid>
       <description></description>
     </item>
-    
+    <item>
+      <title>EGT</title>
+      <link>//localhost:1313/providers/egt/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/egt/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>EvoPlay</title>
+      <link>//localhost:1313/providers/evoplay/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/evoplay/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Igt</title>
+      <link>//localhost:1313/providers/igt/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/igt/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ISoftBet</title>
+      <link>//localhost:1313/providers/isoftbet/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/isoftbet/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Merkur Slots</title>
+      <link>//localhost:1313/providers/merkur-slots/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/merkur-slots/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Microgaming</title>
+      <link>//localhost:1313/providers/microgaming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/microgaming/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Net Ent</title>
+      <link>//localhost:1313/providers/net-ent/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/net-ent/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Novomatic</title>
-      <link>https://examplesite.com/providers/novomatic/</link>
-      <pubDate>Fri, 15 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/novomatic/</guid>
+      <link>//localhost:1313/providers/novomatic/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/novomatic/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>Pragmatic Play</title>
-      <link>https://examplesite.com/providers/pragmatic-play/</link>
-      <pubDate>Fri, 15 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/pragmatic-play/</guid>
+      <title>Nucleos Gaming</title>
+      <link>//localhost:1313/providers/nucleos-gaming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/nucleos-gaming/</guid>
       <description></description>
     </item>
-    
+    <item>
+      <title>Play Tech</title>
+      <link>//localhost:1313/providers/play-tech/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/play-tech/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Play&#39;n GO</title>
-      <link>https://examplesite.com/providers/playn-go/</link>
-      <pubDate>Wed, 13 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/playn-go/</guid>
+      <link>//localhost:1313/providers/playn-go/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/playn-go/</guid>
       <description></description>
     </item>
-    
+    <item>
+      <title>Pragmatic Play</title>
+      <link>//localhost:1313/providers/pragmatic-play/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/pragmatic-play/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Realtime Gaming</title>
-      <link>https://examplesite.com/providers/realtime-gaming/</link>
-      <pubDate>Mon, 11 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/realtime-gaming/</guid>
+      <link>//localhost:1313/providers/realtime-gaming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/realtime-gaming/</guid>
       <description></description>
     </item>
-    
     <item>
-      <title>igt</title>
-      <link>https://examplesite.com/providers/igt/</link>
-      <pubDate>Sun, 10 Nov 2019 13:39:07 +0600</pubDate>
-      
-      <guid>https://examplesite.com/providers/igt/</guid>
+      <title>Rival</title>
+      <link>//localhost:1313/providers/rival/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/rival/</guid>
       <description></description>
     </item>
-    
+    <item>
+      <title>Thunderkick</title>
+      <link>//localhost:1313/providers/thunderkick/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/thunderkick/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yggdrasil Gaming</title>
+      <link>//localhost:1313/providers/yggdrasil-gaming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/providers/yggdrasil-gaming/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

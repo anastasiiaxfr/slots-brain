@@ -523,12 +523,12 @@ weight = 7
 currenLang = "RU"
 theme = "night"
 
-logo = "images/logo.png"
+logo = "images/casinos/logo.png"
 logoWhite = "images/logo-w.png"
 logo_height = "40"
 
-og_image = "images/og_image.jpg"
-seo_image = "images/og_image.jpg"
+og_image = "images/demo/arcade-hero.jpg"
+seo_image = "images/demo/arcade-hero.jpg"
 
 home = "Home"
 site_name = "Slot_Brain"

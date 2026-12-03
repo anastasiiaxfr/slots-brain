@@ -1,7 +1,7 @@
 ---
 title: "RISE OF OLYMPUS"
 # meta description
-description : " "
+description: "A sample game profile in the demo catalog."
 
 date: 2019-11-12T13:39:07+06:00
 draft: false
@@ -22,8 +22,8 @@ multiplayer: "No"
 site: "https://www.slotman.com/en/games/spinomenal/Slotman/51584"
 
 # page title background image
-bg_image: "images/backgrounds/header-bg.jpg"
-feature: "images/games/BigBadWolf.webp"
+bg_image: "images/backgrounds/header-bg.png"
+feature: "images/games/RiseofOlympus.webp"
   
 
 

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Quartz Room on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/casinos/quartz-room/</link>
+    <description>Recent content in Quartz Room on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="//localhost:1313/casinos/quartz-room/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Quartz Room Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_1/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_1/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Quartz Room lounge.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

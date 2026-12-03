@@ -3,15 +3,19 @@
   <!-- BEGIN affiliate-card -->
 
   <figure class="affiliate">
-    <a class="affiliate-logo" href="{{ .RelPermalink }}">
-      {{ if .Params.logo }}
-
-      {{ range $image, $images := .Params.logo }}
-      {{ if eq $image 0 }}
-      <img src="{{ . | relURL }}" alt="{{ $.Params.title | title}}">
+    {{ $cover := .Params.feature }}
+    {{ if and (not $cover) .Params.casinos }}
+      {{ range first 1 (where (where .Site.RegularPages "Type" "casino") "Title" .Params.casinos) }}
+        {{ $cover = .Params.feature }}
       {{ end }}
-      {{ end }}
-
+    {{ end }}
+    <a class="affiliate-logo{{ with $cover }} affiliate-logo--cover{{ end }}" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
+      {{ with $cover }}
+        <img src="{{ . | relURL }}" alt="" loading="lazy">
+      {{ else }}
+        {{ range first 1 (.Params.logo | default slice) }}
+          <img src="{{ . | relURL }}" alt="" loading="lazy">
+        {{ end }}
       {{ end }}
     </a>
     <figcaption class="affiliate-content"> 
@@ -35,7 +39,7 @@
       </a>
 
       <a href="{{ .RelPermalink }}" class="btn btn-bd"> 
-        {{ i18n "review" }}: 
+        {{ i18n "review" }}
       </a>
 
     </figcaption>

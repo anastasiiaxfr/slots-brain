@@ -9,7 +9,7 @@
                 <div class="box-inline my-3">
 
                   <a href="{{ .Permalink }}" class="box-inline-pic d-none d-sm-block col-lg-3 col-12 mb-2 mb-lg-0">
-                    <img src="{{ .Params.feature }}" alt="{{ .Params.title }}">
+                    <img src="{{ .Params.feature | relURL }}" alt="{{ .Params.title }}">
     <!-- <hgroup>
       <small>{{ .Lastmod.Format "01/02/06" }}</small>
       <span>{{ .Lastmod.Format "15:04" }}</span>
@@ -36,7 +36,7 @@
   <div class="box-inline flex-wrap my-3">
 
     <a href="{{ .Permalink }}" class="box-inline-pic d-none d-sm-block col-lg-3 col-12 mb-2 mb-lg-0">
-      <img src="{{ .Params.feature }}" alt="{{ .Params.title }}">
+      <img src="{{ .Params.feature | relURL }}" alt="{{ .Params.title }}">
    <!--  <hgroup>
       <small>{{ .Lastmod.Format "01/02/06" }}</small>
       <span>{{ .Lastmod.Format "15:04" }}</span>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tag6 on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/ru/tags/tag6/</link>
+    <description>Recent content in Tag6 on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Wed, 20 Nov 2019 07:39:07 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/ru/tags/tag6/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>News post 2-(copy) TEST</title>
+      <link>//localhost:1313/ru/news/news-post-2-copy/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/news/news-post-2-copy/</guid>
+      <description>&lt;p&gt;Bla-bla-woohoo!&lt;br&gt;&#xA;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

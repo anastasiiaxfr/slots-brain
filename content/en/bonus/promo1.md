@@ -1,19 +1,19 @@
 ---
 draft: false
 type: bonus
-description : "Ledies watch for smart girl."
+description: "A fictional bonus with sample limits and eligibility terms."
 
 title: "Promo 1"
 date: 2019-11-25T13:39:07+06:00
 
 # use jpg for single pg bg 
-BgImage: "images/bonuses/bg1.jpg"
+BgImage: "images/demo/arcade-hero.jpg"
 
 # PNG
-bonusCasinoLogo : "images/casinos/bonusTitle-casinoTitle.png"
+bonusCasinoLogo : "images/casinos/logo.png"
 
 bonus : "Cashback"
-casinos : "Casino 1"
+casinos : "Aurora Lounge"
 
 fs: "50"
 promocode: "SM75"
@@ -48,6 +48,10 @@ currencies : [ "EUR", "USD", "UAH", "RUB", "CAD" ]
 payments : [ "Visa", "MC", "Neteller", "Scrill", "WM", "PayPal" ]
 
 terms: "https://casinos.com/bonus/terms/"
-site: "https://casinos.com/bonus/"
+site: "https://example.com/"
 
 ---
+
+A fictional bonus with sample limits and eligibility terms.
+
+Sample terms for the demo catalog.

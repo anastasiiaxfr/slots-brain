@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/ru/categories/blog/</link>
+    <description>Recent content in Blog on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/ru/categories/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Тренировка перед «Неоновым ралли»</title>
+      <link>//localhost:1313/ru/news/post2/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post2/</guid>
+      <description>&lt;p&gt;Вымышленное «Неоновое ралли» показывает таблицу результатов и ежедневные испытания.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Что внутри Aurora Lounge</title>
+      <link>//localhost:1313/ru/news/post4/</link>
+      <pubDate>Fri, 22 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/news/post4/</guid>
+      <description>&lt;p&gt;В карточке вымышленного клуба показаны примеры способов оплаты и заметки для обзора.&lt;/p&gt;&#xA;&lt;p&gt;Все примеры в этой записи вымышлены.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

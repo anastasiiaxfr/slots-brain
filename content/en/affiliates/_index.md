@@ -7,7 +7,7 @@ as an SlotsBrain affiliate partner"
 
 draft: false
 
-bgImage : "images/backgrounds/bg-affiliates.jpg"
+bgImage : "images/demo/lounge.jpg"
 color : "white"
 footer: "night"
 hero: "night"

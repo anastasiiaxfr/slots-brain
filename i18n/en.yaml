@@ -277,10 +277,10 @@
   translation: Send us an Email
 
 - id: txt14
-  translation: Find your favourite casino, game or bonus
+  translation: Explore the SlotsBrain demo catalog
 
 - id: txt15
-  translation: in the biggest and most accurate online casino database in the world
+  translation: Sample games, fictional casinos and demo bonuses
 
 - id: txt16
   translation: Subscribe for latest news
@@ -415,3 +415,6 @@
 
 - id: casinos-txt-4
   translation: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto minima reprehenderit, laborum reiciendis unde delectus nostrum consectetur fugit modi praesentium veritatis ipsum assumenda blanditiis dolorum, cupiditate culpa numquam ipsa quas hic excepturi atque aliquam enim. Sequi voluptas molestiae similique, earum dolorum sunt numquam eos distinctio corporis, alias itaque necessitatibus unde." 
+
+- id: provider-demo-figures
+  translation: Demo figures

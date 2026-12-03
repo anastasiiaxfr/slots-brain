@@ -6,9 +6,10 @@
 
 		{{ if .Params.casinos }}
 		<div class="bonus-tags">
-			<a href="{{ `casinos/` | relURL }}{{ .Params.casinos | urlize }}/">
+			{{ $casino := index (where (where .Site.RegularPages "Type" "casino") "Title" .Params.casinos) 0 }}
+			{{ with $casino }}<a href="{{ .RelPermalink }}">{{ else }}<span>{{ end }}
 				{{ .Params.casinos | truncate 50 }}
-			</a>
+			{{ with $casino }}</a>{{ else }}</span>{{ end }}
 		</div>
 		{{ end }}	
 
@@ -72,7 +73,7 @@
 			
 			<div class="bonus-cta">
 				<a href="{{.RelPermalink }}" class="bonus-review"> {{ i18n "review" }} </a>
-				<a href="{{ .Params.site }}?ref={{ .Site.BaseURL }}" class="bonus-visit"> {{ i18n "btn-get-bonus" }} </a>
+				<a href="#" class="bonus-visit"> {{ i18n "btn-get-bonus" }} </a>
 			</div>
 
 			{{ if eq .Params.bonusTC true }}

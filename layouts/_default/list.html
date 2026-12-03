@@ -26,9 +26,9 @@
 <!-- END breadcrumbs -->
 
 <div class="section">
-  <div class="container" {{ if (in .URL "/casinos" | or (in .URL "bonus")) }} style="max-width: 1500px;" {{ end }}>
+  <div class="container" {{ if (in .RelPermalink "/casinos" | or (in .RelPermalink "bonus")) }} style="max-width: 1500px;" {{ end }}>
 
-   {{ if eq .URL "/affiliates/" }}
+   {{ if eq .RelPermalink ("affiliates/" | relLangURL) }}
    {{ partial "_affiliate-list.html" . }}
    
    {{ else }}
@@ -48,11 +48,11 @@
           </hgroup>
         </div>
 
-        {{ if in .URL "/games" }}
+        {{ if in .RelPermalink "/games" }}
         {{ $paginatorGames := .Paginate .Site.RegularPages 1 }}
 
         {{ range $paginatorGames.Pages }}
-        {{ if in .URL "/games" }}
+        {{ if in .RelPermalink "/games" }}
         <div class="col-lg-4 col-12 col-md-6 col-sm-6 mb-2">
          {{ partial "_game-card.html" . }}
        </div>
@@ -61,11 +61,11 @@
 
        {{ else }}
 
-       {{ if in .URL "/bonus" }}
+       {{ if in .RelPermalink "/bonus" }}
        {{ $paginatorBonus := .Paginate .Site.RegularPages 6 }}
 
        {{ range $paginatorBonus.Pages }}
-       {{ if in .URL "/bonus" }}
+       {{ if in .RelPermalink "/bonus" }}
        <div class="col-lg-4 col-md-6 mb-4">
         {{ partial "_bonus-card.html" . }}
       </div>
@@ -74,12 +74,12 @@
       
       {{ else }}
 
-      {{ if in .URL "/casinos" }}
+      {{ if in .RelPermalink "/casinos" }}
       
       {{ $paginatorCasinos := .Paginate .Site.RegularPages 2 }}
 
       {{ range $paginatorCasinos.Pages }}
-      {{ if in .URL "/casinos" }}
+      {{ if in .RelPermalink "/casinos" }}
 
       <div class="col-sm-6 col-md-6">
        {{ partial "_casino-card.html" . }}
@@ -91,17 +91,17 @@
 
       {{ else }}
 
-      {{ if in .URL "/providers" }}
+      {{ if in .RelPermalink "/providers" }}
 
       {{ range .Pages }} 
-      <!--  {{ .URL }} -->
+      <!--  {{ .RelPermalink }} -->
       {{ end }}
 
       {{ else }}
 
 
 
-      {{ if eq .URL "/affiliates/review/" }}
+      {{ if eq .RelPermalink ("affiliates/review/" | relLangURL) }}
 
       {{ partial "_affiliate-parent.html" . }}
       
@@ -170,7 +170,7 @@
       {{ range $paginator.Pages }}
 
 
-          {{ if in .URL "/games" }}
+          {{ if in .RelPermalink "/games" }}
 
           <div class="col-lg-4 col-12 col-md-6 col-sm-6 mb-2">
            {{ partial "_game-card.html" . }}
@@ -179,7 +179,7 @@
          {{ else }}
 
 
-         {{ if in .URL "/bonus" }}
+         {{ if in .RelPermalink "/bonus" }}
 
          <div class="col-md-6 mb-4">
           {{ partial "_bonus-card.html" . }}
@@ -189,7 +189,7 @@
 
 
 
-        {{ if in .URL "/casinos" }}
+        {{ if in .RelPermalink "/casinos" }}
         <div class="col-md-6 mb-4">
           casinos
         </div>
@@ -215,16 +215,16 @@
 
       <section class="row mt-4">
 
-        {{ if in .URL "/games" }}
+        {{ if in .RelPermalink "/games" }}
         {{ partial "_game-related-top.html" . }}
         
         {{ else }}
-        {{ if in .URL "/casinos" }}
+        {{ if in .RelPermalink "/casinos" }}
         <div class="col-12 px-4">
          {{ partial "_casino-slider.html" . }} 
        </div>
        {{ else }}
-       {{ if in .URL "/bonus" }}
+       {{ if in .RelPermalink "/bonus" }}
        <div class="col-12 px-4">
          {{ partial "_bonus-slider.html" . }} 
        </div>
@@ -238,24 +238,24 @@
    </article>
    <aside class="col-lg-3">
     <div>
-      {{ if in .URL "/games" }}
+      {{ if in .RelPermalink "/games" }}
 
       {{ partial "_game-sidebar.html" . }}
 
 
       {{ else }}
 
-      {{ if in .URL "/bonus" }}
+      {{ if in .RelPermalink "/bonus" }}
       {{ partial "_bonus-sidebar.html" . }}
 
       {{ else }}
 
-      {{ if in .URL "/affiliates/review/" }}
+      {{ if in .RelPermalink "/affiliates/review/" }}
       {{ partial "_affiliate-sidebar.html" . }}
 
 
       {{ else }} 
-      {{ if in .URL "/casinos" }}
+      {{ if in .RelPermalink "/casinos" }}
       {{ partial "_casino-sidebar.html" . }}
 
 

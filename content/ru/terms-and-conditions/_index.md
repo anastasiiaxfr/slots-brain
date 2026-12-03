@@ -2,7 +2,7 @@
 title: "Terms & Conditions"
 draft: false
 description : "This is meta description"
-bgImage : "images/backgrounds/bg-terms.jpg"
+bgImage : "images/backgrounds/bg-about.jpg"
 color : "white"
 footer: "night"
 hero: "night"

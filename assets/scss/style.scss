@@ -85,3 +85,38 @@ Website :	www.themefisher.com
 
 
 
+@import 'templates/casino-review.scss';
+@import 'templates/bonus-review.scss';
+@import 'templates/provider-profile.scss';
+
+.dropdown-menu,
+.form-control {
+  border-radius: 0;
+}
+
+button,
+[role="button"],
+.btn,
+.btn-link,
+.btn-link-sm,
+.btn-link-md,
+.btn-none,
+.btn-text,
+.btn-top,
+a.bonus-read-more,
+a.bonus-visit,
+a.bonus-review,
+.casino-review__button,
+.casino-review__site,
+.bonus-review__action,
+.bonus-review__terms-link {
+  border-radius: 0;
+
+  // Content styles also target links nested inside review and product pages.
+  text-decoration: none !important;
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}

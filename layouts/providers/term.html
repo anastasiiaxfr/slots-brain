@@ -1,0 +1,45 @@
+{{ define "main" }}
+  {{ $stats := index .Site.Data.provider_demo_stats (.Data.Term | urlize) }}
+  {{ $games := where .Pages "Type" "game" }}
+  {{ $casinos := where .Pages "Type" "casino" }}
+  <div class="container provider-profile">
+    <nav class="mb-3" aria-label="{{ i18n "providers" }}">
+      <a class="btn-link-sm" href="{{ "providers/" | relLangURL }}">← {{ i18n "txt17" }}</a>
+    </nav>
+    <header class="casino-review casino-review__hero">
+      <div class="casino-review__intro">
+        <p>{{ i18n "provider" }}</p>
+        <h1>{{ .Title }}</h1>
+      </div>
+      <div class="casino-review__media">
+        {{ partial "_provider-image.html" (dict "name" .Data.Term "site" .Site "hero" true) }}
+      </div>
+    </header>
+    {{ with $stats }}
+      <section class="provider-profile__panel" aria-labelledby="provider-stats">
+        <h2 id="provider-stats">{{ i18n "provider-demo-figures" }}</h2>
+        {{ partial "_provider-metrics.html" . }}
+      </section>
+    {{ end }}
+    {{ with $games }}
+      <section class="provider-profile__panel" aria-labelledby="provider-games">
+        <h2 id="provider-games">{{ i18n "games" }}</h2>
+        <div class="row">
+          {{ range . }}
+            <div class="col-sm-6 col-md-4 col-lg-3 mb-3">
+              {{ partial "_game-card.html" . }}
+            </div>
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+    {{ with $casinos }}
+      <section class="provider-profile__panel" aria-labelledby="provider-casinos">
+        <h2 id="provider-casinos">{{ i18n "casinos" }}</h2>
+        <div class="casino-card-grid">
+          {{ range . }}{{ partial "_casino-card.html" . }}{{ end }}
+        </div>
+      </section>
+    {{ end }}
+  </div>
+{{ end }}

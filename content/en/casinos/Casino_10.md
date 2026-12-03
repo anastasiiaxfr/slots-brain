@@ -1,17 +1,18 @@
 ---
-title: "Casino 10"
+title: "Violet Pier"
 # meta description
-description : "Smart watch for everyone"
+description: "A sample review of the fictional Violet Pier lounge."
 
 date: 2019-11-25T13:39:07+06:00
 draft: false
 type: casino
+feature: "images/demo/casinos/violet-pier.jpg"
 
 #categories
 casinos: ["Mobile", "Crypto"]
-owner: "Direx N.V"
+owner: "Violet Pier Studio"
 established: "2014"
-licences: ["Gibraltar", "United Kingdom", ]
+licences: ["Demo"]
 
 geo: ["UA", "UK", "USA"]
 geo_resrticted: ["It", "PLN"]
@@ -66,9 +67,9 @@ bad:
 
 
 affiliates: "Affiliates8"
-site: "http://casinoSite.com"
-support: "support@casinoName.com"
-terms: "https://casino.com/terms"
+site: "https://example.com/"
+support: "mailto:demo@example.com"
+terms: "https://example.com/terms"
 policy: "https://casino.com/policy"
 tournaments: "#"
 games_link: "#"
@@ -89,16 +90,10 @@ bonuses: ["3rd Deposit Bonus", "2nd Deposit Bonus"]
 
 
 # images
-bg_image: "images/casinos/bg-casino.jpg"
+bg_image: "images/demo/lounge.jpg"
 logo: 
   - "images/casinos/logo.png"
   - "images/casinos/logo-w.png"
 ---
 
-Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
-
-#### Product Features
-
-* Mapped with 3M™ Thinsulate™ Insulation [40G Body / Sleeves / Hood]
-* Embossed Taffeta Lining
-* DRYRIDE Durashell™ 2-Layer Oxford Fabric [10,000MM, 5,000G]
+A sample review of the fictional Violet Pier lounge.

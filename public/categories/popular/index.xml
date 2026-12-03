@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Popular on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/categories/popular/</link>
+    <description>Recent content in Popular on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/categories/popular/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neon Rally opens for practice</title>
+      <link>//localhost:1313/news/post2/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/news/post2/</guid>
+      <description>&lt;p&gt;The fictional Neon Rally introduces a practice scoreboard and daily challenges.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A preview of bonus cards</title>
+      <link>//localhost:1313/news/post5/</link>
+      <pubDate>Sun, 24 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/news/post5/</guid>
+      <description>&lt;p&gt;See how the catalog displays sample limits, promo codes and free spins.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Three ways to filter the library</title>
+      <link>//localhost:1313/news/post3/</link>
+      <pubDate>Sat, 23 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/news/post3/</guid>
+      <description>&lt;p&gt;Compare the sample game catalog by category, studio or featured collection.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Meet the arcade collection</title>
+      <link>//localhost:1313/news/post6/</link>
+      <pubDate>Wed, 20 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/news/post6/</guid>
+      <description>&lt;p&gt;The arcade collection groups themed covers and demo game profiles in one place.&lt;/p&gt;&#xA;&lt;p&gt;All examples in this post are fictional.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

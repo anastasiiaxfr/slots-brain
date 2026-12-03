@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tops on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/ru/games/tops/</link>
+    <description>Recent content in Tops on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Sun, 17 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/ru/games/tops/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CONTACT</title>
+      <link>//localhost:1313/ru/games/other/contact/</link>
+      <pubDate>Sun, 17 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/games/other/contact/</guid>
+      <description>&lt;p&gt;Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

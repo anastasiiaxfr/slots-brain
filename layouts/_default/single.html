@@ -6,7 +6,7 @@
 
 <article class="page-single">
 
-  <section class="{{ if not (in .URL "games") }} bg-light {{ else }}  bg-dark-blue {{ end }}">
+  <section class="{{ if not (in .RelPermalink "games") }} bg-light {{ else }}  bg-dark-blue {{ end }}">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-md-12 page-breadcrumb py-3">
@@ -15,29 +15,29 @@
       </div>
     </div>
   </section>
-  <section class="page-single-wrap py-0  {{ if (in .URL "games") }} bg-night {{ end }}">
+  <section class="page-single-wrap py-0  {{ if (in .RelPermalink "games") }} bg-night {{ end }}">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-12 py-2 py-sm-5">
 
-          <article class="page-single-content  {{ if ((in .URL "casinos") | or (in .URL "games")| or (in .URL "affiliates")) }} bxsd {{ end }}">
-            {{ if (in .URL "affiliates") }}
+          <article class="page-single-content  {{ if ((in .RelPermalink "games") | or (in .RelPermalink "affiliates")) }} bxsd {{ end }}">
+            {{ if (in .RelPermalink "affiliates") }}
             <!-- <h2 class="h4 my-4 text-center"> {{ .Title }} </h2> -->
             {{ partial "_affiliate-single.html" . }}
             
             {{ else }}
 
-            {{ if (in .URL "bonus") }}
+            {{ if (in .RelPermalink "bonus") }}
             {{ partial "_bonus-single.html" . }}
 
             {{ else }}
 
-            {{ if (in .URL "casinos") }}
+            {{ if (in .RelPermalink "casinos") }}
             {{ partial "_casino-single.html" . }}
             
             {{ else }}
 
-            {{ if (in .URL "games") }}
+            {{ if (in .RelPermalink "games") }}
 
             
 
@@ -81,25 +81,25 @@
 
           <section class="mt-4">
             
-            {{ if (in .URL "affiliates") }}
+            {{ if (in .RelPermalink "affiliates") }}
             {{ partial "_affiliate-related.html" . }}
             
 
             {{ else }}
 
-            {{ if (in .URL "bonus") }}
+            {{ if (in .RelPermalink "bonus") }}
             {{ partial "_bonus-related.html" . }}
             
             
             {{ else }}
 
-            {{ if (in .URL "casinos") }}
+            {{ if (in .RelPermalink "casinos") }}
             {{ partial "_casino-related.html" . }}
 
 
             {{ else }}
             
-            {{ if (in .URL "games") }}
+            {{ if (in .RelPermalink "games") }}
             {{ partial "_game-slider-cat.html" . }}
             {{ else }}
             {{ partial "_news-related-inline.html" . }}

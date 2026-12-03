@@ -1,29 +1,25 @@
 ---
-title: "News post 2"
+title: "Three ways to filter the library"
 date: 2019-11-23T13:39:07+06:00
-draft: false
+draft: true
 type: news
 
 # meta description
-description : "Ledies watch for smart girl."
+description: "Compare the sample game catalog by category, studio or featured collection."
 
 # page title background image for hero on single page
-bgImage : "images/news/bg-post-hero.jpg"
+bgImage : "images/demo/news.jpg"
 
 # thumb Images
 # first image will be shown in the news page item
-feature: "images/news/bg-post-thumb.jpg"
+feature: "images/demo/news.jpg"
 
 # categories
 categories : ["popular", "news"]
-tags : ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6"]
+tags: ["demo", "catalog"]
 
 ---
 
-Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat eleifend leo.
+Compare the sample game catalog by category, studio or featured collection.
 
-#### Product Features
-
-* Mapped with 3M™ Thinsulate™ Insulation [40G Body / Sleeves / Hood]
-* Embossed Taffeta Lining
-* DRYRIDE Durashell™ 2-Layer Oxford Fabric [10,000MM, 5,000G]
+All examples in this post are fictional.

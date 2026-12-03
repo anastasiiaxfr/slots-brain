@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Contact on Slotman Brain</title>
-    <link>https://examplesite.com/search/</link>
-    <description>Recent content in Contact on Slotman Brain</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Search result on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/search/</link>
+    <description>Recent content in Search result on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
-    
-	<atom:link href="https://examplesite.com/search/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate></lastBuildDate>
+    <atom:link href="//localhost:1313/search/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

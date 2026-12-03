@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Comet Club on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/casinos/comet-club/</link>
+    <description>Recent content in Comet Club on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/casinos/comet-club/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Promo 3</title>
+      <link>//localhost:1313/bonus/promo8/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/bonus/promo8/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Promo 4</title>
+      <link>//localhost:1313/bonus/promo4/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/bonus/promo4/</guid>
+      <description>&lt;p&gt;A fictional bonus with sample limits and eligibility terms.&lt;/p&gt;&#xA;&lt;p&gt;Sample terms for the demo catalog.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Comet Club Partners</title>
+      <link>//localhost:1313/affiliates/review/aff_2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/affiliates/review/aff_2/</guid>
+      <description>&lt;p&gt;A sample affiliate programme for the fictional Comet Club lounge.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

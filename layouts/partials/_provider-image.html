@@ -1,0 +1,15 @@
+{{- $slug := .name | urlize -}}
+{{- $logo := printf "images/providers/%s.png" $slug -}}
+{{- $image := index .site.Data.provider_covers $slug -}}
+{{- if not $image -}}
+  {{- $image = "images/demo/lounge.jpg" -}}
+  {{- if fileExists (printf "static/%s" $logo) -}}
+    {{- $image = $logo -}}
+  {{- end -}}
+{{- end -}}
+{{- if .hero }}
+  <img class="casino-review__cover" src="{{ $image | relURL }}" alt="" fetchpriority="high">
+{{- else }}
+  <img src="{{ $image | relURL }}" alt="" loading="lazy">
+  <span class="provider-card-name">{{ .name }}</span>
+{{- end }}

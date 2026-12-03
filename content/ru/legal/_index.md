@@ -12,7 +12,7 @@ subtitle: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam, 
 
 draft: false
 
-bgImage : "images/backgrounds/bg-bonuses.jpg"
+bgImage : "images/demo/arcade-hero.jpg"
 color : "white"
 footer: "night"
 hero: "night"

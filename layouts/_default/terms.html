@@ -1,3 +1,9 @@
+{{ define "initialize" }}
+	{{ if eq .RelPermalink ("casinos/" | relLangURL) }}
+		{{ $paginator := .Paginate (where .Site.RegularPages "Type" "casino") }}
+	{{ end }}
+{{ end }}
+
 {{ define "main" }}
 
 
@@ -14,30 +20,30 @@
 </section>
 
 <section class="section">
-	<div class="container" {{ if (in .URL "/bonus" | or ( in .URL "/casinos" )) }} style="max-width: 1500px;" {{ end }}>
+	<div class="container" {{ if (in .RelPermalink "/bonus" | or ( in .RelPermalink "/casinos" )) }} style="max-width: 1500px;" {{ end }}>
 
 		<main class="row">
 
 			<article class="col-lg-9">
 				
-				{{ if in .URL "/games" }}
+				{{ if in .RelPermalink "/games" }}
 				{{ partial "_game-parent.html" . }}
 
 				{{ else }}
-				{{ if in .URL "/bonus" }}
+				{{ if in .RelPermalink "/bonus" }}
 				{{ partial "_bonus-parent.html" . }}
 
 
 				{{ else }}
-				{{ if in .URL "/providers" }}
+				{{ if in .RelPermalink "/providers" }}
 				{{ partial "_provider-parent.html" . }}
 
 				{{ else }}
-				{{ if in .URL "/casinos" }}
+				{{ if in .RelPermalink "/casinos" }}
 				{{ partial "_casino-parent.html" . }}
 				
 				{{ else }}
-				{{ if eq .URL "/affiliates" }}
+				{{ if eq .RelPermalink ("affiliates/" | relLangURL) }}
 				{{ partial "_affiliate-list.html" . }}
 
 				{{ else }}
@@ -53,22 +59,22 @@
 
 			</article>
 			<aside class="col-lg-3">
-				{{ if in .URL "/games" }}
+				{{ if in .RelPermalink "/games" }}
 				{{ partial "_game-sidebar.html" . }}
 
 				{{ else }}
 
-				{{ if in .URL "/bonus" }}
+				{{ if in .RelPermalink "/bonus" }}
 				{{ partial "_bonus-sidebar.html" . }}
 
 				{{ else }}
 
-				{{ if in .URL "/casinos" }}
+				{{ if in .RelPermalink "/casinos" }}
 				{{ partial "_casino-sidebar.html" . }}
 
 				{{ else }}
 
-				{{ if in .URL "/providers" }}
+				{{ if in .RelPermalink "/providers" }}
 				{{ partial "_provider-sidebar.html" . }}
 
 				{{ else }}

@@ -7,7 +7,7 @@ draft: false
 
 description : "This is meta description"
 
-bgImage : "images/backgrounds/bg-providers.jpg"
+bgImage : "images/demo/lounge.jpg"
 color : "white"
 footer: "night"
 hero: "night"

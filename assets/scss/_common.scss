@@ -160,18 +160,17 @@
 		overflow: hidden;
 	}
 	&-poster {
+		position: relative;
 		align-self: stretch;
-		display: flex;
-		align-items: center;
-		justify-content: center;
 		background-color: $blueLight;
 		min-height: 120px;
 		img {
+			position: absolute;
+			inset: 0;
 			display: block;
 			width: 100%;
-			max-width: 200px;
-			object-fit: contain;
-			object-position: 50% 50%;
+			height: 100%;
+			object-fit: cover;
 		}
 	}
 	&-content {
@@ -392,7 +391,6 @@
 	&-info {
 		position: relative;
 		background-color: $greyLight;
-		border-radius: 2px;
 		align-self: stretch;
 		min-height: 190px;
 		overflow: hidden;
@@ -430,7 +428,6 @@
 		top: 0;
 		left: 0;
 		padding: 6px 8px;
-		border-radius: 2px;
 		background-color: darken($extra-color, 10%);
 		color: darken($extra-color, 65%);
 		text-transform: capitalize;
@@ -439,29 +436,32 @@
 		line-height: 1;
 		letter-spacing: 1px;
 	}
-	&-read-more, &-visit, &-review {
+	&-read-more, &-visit, &-review:where(a) {
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
 
 		padding: 8px 16px;
 
-		border: 1.5px solid $main;
-		border-radius: 20pc;
-
 		font-weight: 700;
 		font-size: 13px;
 		line-height: 1;
+		color: inherit;
 		text-decoration: none;
 
+		&:hover, &:active, &:focus {
+			color: inherit;
+			text-decoration: none;
+		}
 	}
 	&-read-more, &-visit {
-		color: $black;
+		border: 1.5px solid $main;
 		background-color: $main;
+		color: $primary-color;
 
 		&:hover, &:active, &:focus {
-			background-color: transparent;
-			color: $main;
+			background-color: lighten($main, 12%);
+			color: $primary-color;
 		}
 	}
 	&-value {
@@ -516,6 +516,20 @@
 	}
 	p{
 		font-size: 18px;
+	}
+}
+
+.bonus-cta a.bonus-review {
+	background-color: transparent;
+	border: 1.5px solid currentColor;
+	color: $main;
+}
+
+.bg-night .slider-wrap .btn-link[role="button"] {
+	color: $main;
+
+	&:hover, &:active, &:focus {
+		color: lighten($main, 18%);
 	}
 }
 /* END Bonuses */
@@ -977,33 +991,30 @@ aside {
 
 	&-feature {
 		position: relative;
-
-		height: 120px;
+		aspect-ratio: 16 / 9;
 		width: 100%;
 		overflow: hidden;
-
-		display: flex;
-		align-items: center;
-		justify-content: center;
-
 		border-bottom: 1px solid darken($extra-color, 10%);
-		//background-color: darken($extra-color, 10%);
-		background-color: #c3c3c3;
-		span {
-			padding: 10px;
-			font-size: 1.5rem;
-			font-weight: 900;
-			line-height: 0.9;	
-			text-align: center;
-			text-shadow: 0 0 0;
-			color: $main;
-		}
+		background: #20253a;
+
 		img {
 			display: block;
-			height: 98px;
-			width: auto;
-			object-fit: contain;
+			height: 100%;
+			width: 100%;
+			object-fit: cover;
 		}
+	}
+
+	&-name {
+		position: absolute;
+		inset: auto 0 0;
+		padding: 1.4rem .75rem .6rem;
+		background: linear-gradient(transparent, rgba(14, 18, 31, .96) 75%);
+		color: #fff;
+		font-size: 1rem;
+		font-weight: 700;
+		line-height: 1.2;
+		overflow-wrap: anywhere;
 	}
 
 	&-tags {
@@ -1080,6 +1091,12 @@ aside {
 			height: auto;
 			object-fit: contain;
 			object-position: center;
+		}
+
+		&--cover img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
 		}
 	}
 	&-site {

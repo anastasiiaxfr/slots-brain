@@ -1,14 +1,68 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tags on Slotman Brain</title>
-    <link>https://examplesite.com/ru/tags/</link>
-    <description>Recent content in Tags on Slotman Brain</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>Tags on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/ru/tags/</link>
+    <description>Recent content in Tags on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
     <language>ru-ru</language>
-    
-	<atom:link href="https://examplesite.com/ru/tags/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
+    <atom:link href="//localhost:1313/ru/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Catalog</title>
+      <link>//localhost:1313/ru/tags/catalog/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/tags/catalog/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Demo</title>
+      <link>//localhost:1313/ru/tags/demo/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/tags/demo/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tag1</title>
+      <link>//localhost:1313/ru/tags/tag1/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/tags/tag1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tag2</title>
+      <link>//localhost:1313/ru/tags/tag2/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/tags/tag2/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tag3</title>
+      <link>//localhost:1313/ru/tags/tag3/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/tags/tag3/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tag4</title>
+      <link>//localhost:1313/ru/tags/tag4/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/tags/tag4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tag5</title>
+      <link>//localhost:1313/ru/tags/tag5/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/tags/tag5/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tag6</title>
+      <link>//localhost:1313/ru/tags/tag6/</link>
+      <pubDate>Wed, 20 Nov 2019 07:39:07 +0000</pubDate>
+      <guid>//localhost:1313/ru/tags/tag6/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

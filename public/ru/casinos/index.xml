@@ -1,15 +1,110 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>All Casinos on Slotman Brain</title>
-    <link>https://examplesite.com/ru/casinos/</link>
-    <description>Recent content in All Casinos on Slotman Brain</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <title>All Casinos on Slot Brain - The number one source for your casino news</title>
+    <link>//localhost:1313/ru/casinos/</link>
+    <description>Recent content in All Casinos on Slot Brain - The number one source for your casino news</description>
+    <generator>Hugo</generator>
     <language>ru-ru</language>
     <lastBuildDate>Mon, 25 Nov 2019 13:39:07 +0600</lastBuildDate>
-    
-	<atom:link href="https://examplesite.com/ru/casinos/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <atom:link href="//localhost:1313/ru/casinos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Aurora Lounge</title>
+      <link>//localhost:1313/ru/casinos/aurora-lounge/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/aurora-lounge/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Big Brand</title>
+      <link>//localhost:1313/ru/casinos/big-brand/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/big-brand/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Braking Bad</title>
+      <link>//localhost:1313/ru/casinos/braking-bad/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/braking-bad/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Comet Club</title>
+      <link>//localhost:1313/ru/casinos/comet-club/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/comet-club/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Coral Vault</title>
+      <link>//localhost:1313/ru/casinos/coral-vault/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/coral-vault/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Crypto</title>
+      <link>//localhost:1313/ru/casinos/crypto/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/crypto/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Downloads</title>
+      <link>//localhost:1313/ru/casinos/downloads/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/downloads/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Instant Play</title>
+      <link>//localhost:1313/ru/casinos/instant-play/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/instant-play/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mobile</title>
+      <link>//localhost:1313/ru/casinos/mobile/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/mobile/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Moonlit Arcade</title>
+      <link>//localhost:1313/ru/casinos/moonlit-arcade/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/moonlit-arcade/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Nova Terrace</title>
+      <link>//localhost:1313/ru/casinos/nova-terrace/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/nova-terrace/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pixel Harbor</title>
+      <link>//localhost:1313/ru/casinos/pixel-harbor/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/pixel-harbor/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sports</title>
+      <link>//localhost:1313/ru/casinos/sports/</link>
+      <pubDate>Mon, 25 Nov 2019 13:39:07 +0600</pubDate>
+      <guid>//localhost:1313/ru/casinos/sports/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Quartz Room</title>
+      <link>//localhost:1313/ru/casinos/quartz-room/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/ru/casinos/quartz-room/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

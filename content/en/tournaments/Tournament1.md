@@ -1,32 +1,30 @@
 ---
 draft: false
 type: tournament
-description : "Ledies watch for smart girl."
+description: "A practice tournament with virtual points."
 
-title: "Tournament #26"
-content : "Hurry up! Limited time offer. Grab ot now!"
-subtitle : "Prize: 1500 EUR"
+title: "Neon Rally"
+content: "A practice tournament with virtual points."
+subtitle: "Prize pool: 1,500 points"
 
 # set timer
-timerYear: 2020
-timerMonth: 09
-timerDay: 01
+timerYear: 2027
+timerMonth: 1
+timerDay: 15
 timerHour: 12
 
 # button
-btnLabel : "More info"
+btnLabel: "Details"
 
 # Info
-prize: "1500 eur"
+prize: "1 500"
 
 
-info: "Simply collect points in qualifying slot games between 20/07/2020 09:00 GMT and 25/07/2020 08:59 GMT and Top 20 players with most points will share €1,500 prize pool! Wager of €1 real money equals 1 point. Win criteria: by Bet - The winner is the one with the biggest sum of bets (in money equivalent). Good luck!"
+info: "A practice tournament with virtual points."
 
 # use jpg for single pg bg 
-BgImage: "images/bonuses/bg1.jpg"
+BgImage: "images/demo/arcade-hero.jpg"
 
 ---
 
-# PRIZES
-
-# GAMES IN THIS TOURNAMENT
+A practice tournament with virtual points.

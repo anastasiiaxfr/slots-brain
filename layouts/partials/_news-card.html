@@ -2,8 +2,8 @@
   <figure class="box-col-two">
     <a class="box-col-two-pic" href={{ .Permalink }}>
       {{ if .Params.feature }}
-      <img src="{{ .Params.feature }}" alt="{{ .Params.title }}"> {{ else }}
-      <img src="{{ `/images/background/all-news.jpg` | relURL }}" alt="{{ .Params.title }}"> 
+      <img src="{{ .Params.feature | relURL }}" alt="{{ .Params.title }}"> {{ else }}
+      <img src="{{ `images/demo/news.jpg` | relURL }}" alt="{{ .Params.title }}">
       {{ end }}
     </a>
     <a href="{{ .Permalink }}">
