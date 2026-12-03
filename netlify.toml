@@ -1,7 +1,6 @@
 [build]
-	publish = "public"
-	command = "hugo --gc --minify"
-
+  publish = "public"
+  command = 'hugo --gc --minify --baseURL "${DEPLOY_PRIME_URL:-${URL:-/}}"'
 
 [build.environment]
-	HUGO_VERSION = "0.69.2"
+  HUGO_VERSION = "0.157.0"
